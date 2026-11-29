@@ -1,5 +1,6 @@
-== grade Sat Nov 28 22:07:37 UTC 2026 ==
+== grade Sun Nov 29 02:38:42 UTC 2026 ==
 nothing to grade
+  parlays 2026-11-28: slate not final yet (5/13 games) — left ungraded
 
 === Parlays ===
 core     4/16  P&L -2.90u
@@ -13,7 +14,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/71  P&L -21.48u
 
 === Record ===
-== board Sat Nov 28 22:07:38 UTC 2026 ==
+== board Sun Nov 29 02:38:42 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  L. Draisaitl            EDM  SEA  F    3.75  22.6  0.542   -119        0.623       
 2  C. Gauthier             ANA  LAK  F    4.45  19.3  0.519   -108          0.7       
@@ -42,7 +43,7 @@ TOTAL    13/71  P&L -21.48u
 25 M. Necas                COL  SJS  F    2.05  19.8  0.321   +211        0.338       
 
 527 players, 13 games -> docs/index.html
-== parlays Sat Nov 28 22:08:23 UTC 2026 ==
+== parlays Sun Nov 29 02:39:27 UTC 2026 ==
 
 [core] fair +270 (26.995%)  (no book prices)
    C. Gauthier     ANA sog3 70%         4.45 SOG/g · L5 3.0 · 19.3 min · PP 20% · vs LAK B (27.6)
@@ -55,10 +56,10 @@ TOTAL    13/71  P&L -21.48u
    M. Celebrini    SJS sog4 41%         3.85 SOG/g · L5 3.0 · 22.7 min · vs COL B (27.6)
    K. Connor       WPG sog4 40%         3.95 SOG/g · L5 3.4 · 21.9 min · vs NJD C (25.8)
 
-[core2] fair +383 (20.724%)  (no book prices)
+[core2] fair +403 (19.871%)  (no book prices)
    K. Connor       WPG sog3 62%         3.95 SOG/g · L5 3.4 · 21.9 min · vs NJD C (25.8)
-   B. Hagel        TBL sog3 58%         3.75 SOG/g · L5 3.8 · 20.2 min · PP 26% · vs FLA C (25.5)
    A. DeBrincat    DET sog3 58%         3.45 SOG/g · L5 3.6 · 19.5 min · vs NSH A (29.5)
+   J. Chychrun     WSH sog3 56%         3.25 SOG/g · L5 3.0 · 24.1 min · vs STL A (31.1)
 
 [goals4] fair +4612 (2.122%)  (no book prices)
    J. Hughes       NJD goal 40%         3.5 SOG/g · L5 2.8 · 20.6 min · vs WPG B (28.2) · sh% 11.2
@@ -66,5 +67,5 @@ TOTAL    13/71  P&L -21.48u
    A. Panarin      LAK goal 38%         3.17 SOG/g · L5 2.8 · 21.2 min · PP 23% · vs ANA C (25.3) · sh% 10.8
    N. Kucherov     TBL goal 38%         3.4 SOG/g · L5 2.4 · 20.8 min · vs FLA C (25.5) · sh% 11.3
 
-logged 4 tickets to parlays.csv
+logged 0 tickets to parlays.csv
 page re-rendered with parlays
