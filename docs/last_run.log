@@ -1,4 +1,4 @@
-== grade Mon Nov 30 02:57:33 UTC 2026 ==
+== grade Mon Nov 30 04:19:18 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/75  P&L -25.48u
 
 === Record ===
-== board Mon Nov 30 02:57:33 UTC 2026 ==
+== board Mon Nov 30 04:19:18 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  M. Boldy                MIN  CHI  F     3.7  21.5  0.451   +122        0.627       
 2  J. Eriksson Ek          MIN  CHI  F    3.45  19.2  0.409   +144        0.588       
@@ -42,7 +42,7 @@ TOTAL    13/75  P&L -25.48u
 25 T. Bertuzzi             CHI  MIN  F     1.5  16.9  0.181   +452         0.19       
 
 78 players, 2 games -> docs/index.html
-== parlays Mon Nov 30 02:57:40 UTC 2026 ==
+== parlays Mon Nov 30 04:19:25 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
