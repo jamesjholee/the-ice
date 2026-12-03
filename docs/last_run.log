@@ -1,4 +1,4 @@
-== grade Thu Dec  3 17:15:39 UTC 2026 ==
+== grade Thu Dec  3 21:11:42 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/75  P&L -25.48u
 
 === Record ===
-== board Thu Dec  3 17:15:39 UTC 2026 ==
+== board Thu Dec  3 21:11:43 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  L. Draisaitl            EDM  WSH  F    3.65  22.7  0.496   +102        0.573       
 2  M. Celebrini            SJS  NYR  F    3.85  22.6  0.446   +124        0.624       
@@ -42,3 +42,32 @@ TOTAL    13/75  P&L -25.48u
 25 S. Aho                  CAR  CBJ  F     2.5  19.8  0.316   +216        0.396       
 
 497 players, 12 games -> docs/index.html
+== parlays Thu Dec  3 21:12:24 UTC 2026 ==
+
+[ladder4] fair +4529 (2.160%)  (no book prices)
+   M. Celebrini    SJS sog4 41%         3.85 SOG/g · L5 3.6 · 22.6 min · vs NYR B (28.1)
+   T. Meier        NJD sog4 38%         3.75 SOG/g · L5 3.8 · 17.2 min · vs OTT C (26.6)
+   J. Robertson    DAL sog4 37%         3.5 SOG/g · L5 3.4 · 19.9 min · vs SEA A (29.1)
+   T. Thompson     BUF sog4 37%         3.5 SOG/g · L5 2.4 · 19.8 min · vs CGY A (29.1)
+
+[shots6] fair +288 (25.742%)  (no book prices)
+   M. Celebrini    SJS sog2 82%         3.85 SOG/g · L5 3.6 · 22.6 min · vs NYR B (28.1)
+   T. Meier        NJD sog2 80%         3.75 SOG/g · L5 3.8 · 17.2 min · vs OTT C (26.6)
+   J. Robertson    DAL sog2 79%         3.5 SOG/g · L5 3.4 · 19.9 min · vs SEA A (29.1)
+   T. Thompson     BUF sog2 79%         3.5 SOG/g · L5 2.4 · 19.8 min · vs CGY A (29.1)
+   A. Laferriere   LAK sog2 79%         3.7 SOG/g · L5 4.0 · 20.3 min · vs MIN C (25.6)
+   L. Draisaitl    EDM sog2 79%         3.65 SOG/g · L5 2.6 · 22.7 min · vs WSH C (25.9)
+
+[core2] fair +414 (19.441%)  (no book prices)
+   J. Hughes       NJD sog3 59%         3.7 SOG/g · L5 3.8 · 20.6 min · vs OTT C (26.6)
+   A. Laferriere   LAK sog3 58%         3.7 SOG/g · L5 4.0 · 20.3 min · vs MIN C (25.6)
+   L. Draisaitl    EDM sog3 57%         3.65 SOG/g · L5 2.6 · 22.7 min · vs WSH C (25.9)
+
+[goals4] fair +4718 (2.076%)  (no book prices)
+   M. Boldy        MIN goal 40%         3.35 SOG/g · L5 2.4 · 21.3 min · vs LAK B (28.1) · sh% 12.0
+   J. Hughes       NJD goal 38%         3.7 SOG/g · L5 3.8 · 20.6 min · vs OTT C (26.6) · sh% 11.5
+   W. Johnston     DAL goal 37%         3.0 SOG/g · L5 3.2 · 19.5 min · vs SEA A (29.1) · sh% 13.1
+   J. Quinn        BUF goal 37%         3.2 SOG/g · L5 3.6 · 18.6 min · vs CGY A (29.1) · sh% 13.4
+
+logged 4 tickets to parlays.csv
+page re-rendered with parlays

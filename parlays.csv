@@ -74,3 +74,7 @@ id,date,kind,legs,n_legs,fair_p,fair_odds,book_odds,book_p,stake,result,pnl,note
 84,2026-11-28,ladder4,8483445:C. Gauthier:sog4:3.5::0.493|8477934:L. Draisaitl:sog4:3.5::0.411|8484801:M. Celebrini:sog4:3.5::0.407|8478398:K. Connor:sog4:3.5::0.403,4,0.03323,+2909,,,1.0,0,-1.0000,
 85,2026-11-28,core2,8478398:K. Connor:sog3:2.5::0.615|8479542:B. Hagel:sog3:2.5::0.583|8479337:A. DeBrincat:sog3:2.5::0.578,3,0.20724,+383,,,1.0,0,-1.0000,void: B. Hagel; repriced +181
 86,2026-11-28,goals4,8481559:J. Hughes:goal:0.5::0.395|8480027:J. Robertson:goal:0.5::0.379|8478550:A. Panarin:goal:0.5::0.377|8476453:N. Kucherov:goal:0.5::0.376,4,0.02122,+4612,,,1.0,0,-1.0000,
+87,2026-12-03,ladder4,8484801:M. Celebrini:sog4:3.5::0.412|8478414:T. Meier:sog4:3.5::0.383|8480027:J. Robertson:sog4:3.5::0.370|8479420:T. Thompson:sog4:3.5::0.370,4,0.02160,+4529,,,1.0,,,
+88,2026-12-03,shots6,8484801:M. Celebrini:sog2:1.5::0.822|8478414:T. Meier:sog2:1.5::0.802|8480027:J. Robertson:sog2:1.5::0.793|8479420:T. Thompson:sog2:1.5::0.793|8482155:A. Laferriere:sog2:1.5::0.789|8477934:L. Draisaitl:sog2:1.5::0.787,6,0.25742,+288,,,1.0,,,
+89,2026-12-03,core2,8481559:J. Hughes:sog3:2.5::0.588|8482155:A. Laferriere:sog3:2.5::0.577|8477934:L. Draisaitl:sog3:2.5::0.573,3,0.19441,+414,,,1.0,,,
+90,2026-12-03,goals4,8481557:M. Boldy:goal:0.5::0.398|8481559:J. Hughes:goal:0.5::0.382|8482740:W. Johnston:goal:0.5::0.370|8482097:J. Quinn:goal:0.5::0.369,4,0.02076,+4718,,,1.0,,,
