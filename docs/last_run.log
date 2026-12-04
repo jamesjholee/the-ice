@@ -1,74 +1,45 @@
-== grade Thu Dec  3 22:10:03 UTC 2026 ==
+== grade Fri Dec  4 10:49:29 UTC 2026 ==
 nothing to grade
-  parlays 2026-12-03: slate not final yet (0/12 games) — left ungraded
+graded 4 parlay tickets
 
 === Parlays ===
 core     4/17  P&L -3.90u
-core2    2/11  P&L -1.58u
-goals4   0/13  P&L -13.00u
+core2    2/12  P&L -2.58u
+goals4   0/14  P&L -14.00u
 goals6   0/1  P&L -1.00u
-ladder4  1/15  P&L -4.31u
+ladder4  1/16  P&L -5.31u
 mix      0/1  P&L -1.00u
-shots6   3/8  P&L +2.32u
+shots6   3/9  P&L +1.32u
 stack    3/9  P&L -3.01u
-TOTAL    13/75  P&L -25.48u
+TOTAL    13/79  P&L -29.48u
 
 === Record ===
-== board Thu Dec  3 22:10:03 UTC 2026 ==
+== board Fri Dec  4 10:49:30 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  L. Draisaitl            EDM  WSH  F    3.65  22.7  0.496   +102        0.573       
-2  M. Celebrini            SJS  NYR  F    3.85  22.6  0.446   +124        0.624       
-3  J. Robertson            DAL  SEA  F     3.5  19.9  0.423   +136        0.582       
-4  T. Thompson             BUF  CGY  F     3.5  19.8  0.422   +137        0.582       
-5  M. Boldy                MIN  LAK  F    3.35  21.3  0.398   +151        0.548       
-6  C. McDavid              EDM  WSH  F    2.65  23.9  0.395   +153        0.408       
-7  J. Hughes               NJD  OTT  F     3.7  20.6  0.382   +162        0.588       
-8  W. Johnston             DAL  SEA  F     3.0  19.5   0.37   +170        0.499       
-9  A. Panarin              LAK  MIN  F    3.15  21.1   0.37   +171        0.491       
-10 J. Quinn                BUF  CGY  F     3.2  18.6  0.369   +171        0.533       
-11 A. Laferriere           LAK  MIN  F     3.7  20.3  0.359   +178        0.577       
-12 C. Bedard               CHI  NSH  F    2.87  20.1  0.355   +182        0.482       
-13 K. Kaprizov             MIN  LAK  F    2.55  21.6  0.354   +182        0.409       
-14 J. Eriksson Ek          MIN  LAK  F    3.25  18.8  0.353   +184        0.532       
-15 N. MacKinnon            COL  DET  F    3.26  20.3  0.352   +184        0.505       
-16 F. Forsberg             NSH  CHI  F    2.45  19.8  0.349   +187        0.406       
-17 J. Eichel               VGK  UTA  F     2.8  21.1  0.347   +189        0.442       
-18 A. Matthews             TOR  FLA  F     3.1  20.4  0.338   +196        0.481       
-19 J. Farabee              CGY  BUF  F    2.75  19.6  0.334   +199        0.455       
-20 T. Stützle              OTT  NJD  F    2.35  21.3  0.328   +205        0.356       
-21 A. DeBrincat            DET  COL  F     3.3  19.4  0.325   +208        0.537       
-22 L. Cooley               UTA  VGK  F     2.2  19.1  0.325   +208        0.326       
-23 S. Reinhart             FLA  TOR  F     2.8  19.6  0.324   +209         0.46       
-24 T. Meier                NJD  OTT  F    3.75  17.2  0.317   +215        0.595       
-25 S. Aho                  CAR  CBJ  F     2.5  19.8  0.316   +216        0.396       
+1  C. Gauthier             ANA  SEA  F    4.45  19.6  0.559   -127        0.711       
+2  M. Celebrini            SJS  NYI  F    3.85  22.5  0.469   +113        0.639       
+3  T. Thompson             BUF  VAN  F    3.25  19.7  0.419   +139        0.549       
+4  J. Quinn                BUF  VAN  F     3.1  18.6  0.364   +175        0.524       
+5  C. Bedard               CHI  STL  F    2.87  20.1  0.363   +176        0.491       
+6  B. Sennecke             ANA  SEA  F     2.3  20.4  0.351   +185        0.366       
+7  Z. Benson               BUF  VAN  F     2.6  20.6  0.342   +192        0.434       
+8  B. Horvat               NYI  SJS  F    2.75  20.9  0.333   +200        0.468       
+9  J. Snuggerud            STL  CHI  F     2.2  18.2  0.315   +217        0.358       
+10 M. Granlund             ANA  SEA  F     2.1  21.5  0.311   +222        0.327       
+11 D. Holloway             STL  CHI  F    2.55  17.4  0.298   +236        0.426       
+12 R. Kantserov            CHI  STL  F     1.8  18.1  0.289   +246        0.281       
+13 B. Boeser               VAN  BUF  F     1.9  20.5   0.28   +257        0.292       
+14 L. Carlsson             ANA  SEA  F    1.95  19.9  0.276   +263        0.298       
+15 S. Holmstrom            NYI  SJS  F     1.9  18.8  0.275   +263        0.301       
+16 F. Nazar                CHI  STL  F     1.9  18.3  0.272   +267        0.302       
+17 J. DeBrusk              VAN  BUF  F     2.3  17.2  0.258   +288        0.372       
+18 W. Smith                SJS  NYI  F     2.1  18.4  0.257   +289        0.333       
+19 M. Barzal               NYI  SJS  F     2.4  17.7  0.253   +296        0.401       
+20 R. Thomas               STL  CHI  F     1.4  20.3  0.253   +295        0.194       
+21 M. Beniers              SEA  ANA  F    2.25  19.0  0.252   +298        0.332       
+22 A. Wennberg             SJS  NYI  F    1.72  19.6   0.25   +300        0.257       
+23 F. Chytil               VAN  BUF  F    1.93  18.4  0.244   +310        0.299       
+24 E. Pettersson           VAN  BUF  F    1.15  20.8   0.24   +316        0.141       
+25 P. Kane                 CHI  STL  F    2.15  17.8  0.234   +328        0.353       
 
-497 players, 12 games -> docs/index.html
-== parlays Thu Dec  3 22:10:44 UTC 2026 ==
-
-[ladder4] fair +4529 (2.160%)  (no book prices)
-   M. Celebrini    SJS sog4 41%         3.85 SOG/g · L5 3.6 · 22.6 min · vs NYR B (28.1)
-   T. Meier        NJD sog4 38%         3.75 SOG/g · L5 3.8 · 17.2 min · vs OTT C (26.6)
-   J. Robertson    DAL sog4 37%         3.5 SOG/g · L5 3.4 · 19.9 min · vs SEA A (29.1)
-   T. Thompson     BUF sog4 37%         3.5 SOG/g · L5 2.4 · 19.8 min · vs CGY A (29.1)
-
-[shots6] fair +288 (25.742%)  (no book prices)
-   M. Celebrini    SJS sog2 82%         3.85 SOG/g · L5 3.6 · 22.6 min · vs NYR B (28.1)
-   T. Meier        NJD sog2 80%         3.75 SOG/g · L5 3.8 · 17.2 min · vs OTT C (26.6)
-   J. Robertson    DAL sog2 79%         3.5 SOG/g · L5 3.4 · 19.9 min · vs SEA A (29.1)
-   T. Thompson     BUF sog2 79%         3.5 SOG/g · L5 2.4 · 19.8 min · vs CGY A (29.1)
-   A. Laferriere   LAK sog2 79%         3.7 SOG/g · L5 4.0 · 20.3 min · vs MIN C (25.6)
-   L. Draisaitl    EDM sog2 79%         3.65 SOG/g · L5 2.6 · 22.7 min · vs WSH C (25.9)
-
-[core2] fair +414 (19.441%)  (no book prices)
-   J. Hughes       NJD sog3 59%         3.7 SOG/g · L5 3.8 · 20.6 min · vs OTT C (26.6)
-   A. Laferriere   LAK sog3 58%         3.7 SOG/g · L5 4.0 · 20.3 min · vs MIN C (25.6)
-   L. Draisaitl    EDM sog3 57%         3.65 SOG/g · L5 2.6 · 22.7 min · vs WSH C (25.9)
-
-[goals4] fair +4718 (2.076%)  (no book prices)
-   M. Boldy        MIN goal 40%         3.35 SOG/g · L5 2.4 · 21.3 min · vs LAK B (28.1) · sh% 12.0
-   J. Hughes       NJD goal 38%         3.7 SOG/g · L5 3.8 · 20.6 min · vs OTT C (26.6) · sh% 11.5
-   W. Johnston     DAL goal 37%         3.0 SOG/g · L5 3.2 · 19.5 min · vs SEA A (29.1) · sh% 13.1
-   J. Quinn        BUF goal 37%         3.2 SOG/g · L5 3.6 · 18.6 min · vs CGY A (29.1) · sh% 13.4
-
-logged 0 tickets to parlays.csv
-page re-rendered with parlays
+169 players, 4 games -> docs/index.html
