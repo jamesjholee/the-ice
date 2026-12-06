@@ -1,5 +1,6 @@
-== grade Sat Dec  5 22:16:48 UTC 2026 ==
+== grade Sun Dec  6 02:45:43 UTC 2026 ==
 nothing to grade
+  parlays 2026-12-05: slate not final yet (8/12 games) — left ungraded
 
 === Parlays ===
 core     4/17  P&L -3.90u
@@ -13,7 +14,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/79  P&L -29.48u
 
 === Record ===
-== board Sat Dec  5 22:16:48 UTC 2026 ==
+== board Sun Dec  6 02:45:44 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  K. Connor               WPG  VGK  F     3.9  22.2  0.471   +112         0.61       
 2  B. Hagel                TBL  OTT  F    3.75  20.2  0.434   +131        0.596       
@@ -42,7 +43,7 @@ TOTAL    13/79  P&L -29.48u
 25 D. Larkin               MTL  FLA  F    2.87  20.6  0.315   +217        0.445       
 
 498 players, 12 games -> docs/index.html
-== parlays Sat Dec  5 22:17:31 UTC 2026 ==
+== parlays Sun Dec  6 02:46:26 UTC 2026 ==
 
 [ladder4] fair +4411 (2.217%)  (no book prices)
    K. Connor       WPG sog4 40%         3.9 SOG/g · L5 3.8 · 22.2 min · vs VGK C (26.0)
@@ -64,5 +65,5 @@ TOTAL    13/79  P&L -29.48u
    M. Boldy        MIN goal 37%         3.25 SOG/g · L5 2.4 · 21.0 min · vs PHI C (24.6) · sh% 12.7
    D. Pastrnak     BOS goal 36%         3.45 SOG/g · L5 3.0 · 19.5 min · vs DET C (24.7) · sh% 11.2
 
-logged 3 tickets to parlays.csv
+logged 0 tickets to parlays.csv
 page re-rendered with parlays
