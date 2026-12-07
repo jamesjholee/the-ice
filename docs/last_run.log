@@ -1,9 +1,9 @@
-== grade Mon Dec  7 02:53:34 UTC 2026 ==
+== grade Mon Dec  7 04:20:56 UTC 2026 ==
 nothing to grade
-  parlays 2026-12-06: slate not final yet (4/6 games) — left ungraded
+graded 1 parlay tickets
 
 === Parlays ===
-core     4/17  P&L -3.90u
+core     4/18  P&L -4.90u
 core2    2/12  P&L -2.58u
 goals4   0/15  P&L -15.00u
 goals6   0/1  P&L -1.00u
@@ -11,10 +11,10 @@ ladder4  1/17  P&L -6.31u
 mix      0/1  P&L -1.00u
 shots6   3/10  P&L +0.32u
 stack    3/9  P&L -3.01u
-TOTAL    13/82  P&L -32.48u
+TOTAL    13/83  P&L -33.48u
 
 === Record ===
-== board Mon Dec  7 02:53:35 UTC 2026 ==
+== board Mon Dec  7 04:20:56 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. Gauthier             ANA  WPG  F     4.7  19.5  0.559   -127        0.733       
 2  L. Draisaitl            EDM  CHI  F    3.55  22.8  0.518   -107        0.602       
@@ -43,7 +43,7 @@ TOTAL    13/82  P&L -32.48u
 25 S. Crosby               PIT  SJS  F    1.85  19.5  0.268   +273        0.288       
 
 254 players, 6 games -> docs/index.html
-== parlays Mon Dec  7 02:53:54 UTC 2026 ==
+== parlays Mon Dec  7 04:21:18 UTC 2026 ==
 
 [core] fair +257 (27.976%)  (no book prices)
    C. Gauthier     ANA sog3 73%         4.7 SOG/g · L5 4.2 · 19.5 min · PP 22% · vs WPG B (27.9)
