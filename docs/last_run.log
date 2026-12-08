@@ -1,6 +1,5 @@
-== grade Mon Dec  7 04:20:56 UTC 2026 ==
+== grade Tue Dec  8 04:18:52 UTC 2026 ==
 nothing to grade
-graded 1 parlay tickets
 
 === Parlays ===
 core     4/18  P&L -4.90u
@@ -14,41 +13,36 @@ stack    3/9  P&L -3.01u
 TOTAL    13/83  P&L -33.48u
 
 === Record ===
-== board Mon Dec  7 04:20:56 UTC 2026 ==
+== board Tue Dec  8 04:18:52 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  C. Gauthier             ANA  WPG  F     4.7  19.5  0.559   -127        0.733       
-2  L. Draisaitl            EDM  CHI  F    3.55  22.8  0.518   -107        0.602       
-3  M. Celebrini            SJS  PIT  F    3.95  22.5  0.488   +105        0.634       
-4  C. McDavid              EDM  CHI  F    2.75  23.9  0.449   +123        0.465       
-5  K. Connor               WPG  ANA  F    3.75  22.0  0.449   +123        0.578       
-6  T. Thompson             BUF  SEA  F    3.05  19.6  0.384   +161        0.504       
-7  R. Rakell               PIT  SJS  F     2.7  19.7  0.371   +170        0.456       
-8  Z. Benson               BUF  SEA  F    2.75  20.5   0.36   +177        0.451       
-9  F. Forsberg             NSH  STL  F     2.7  19.8  0.356   +181        0.455       
-10 J. Quinn                BUF  SEA  F     3.0  18.3  0.335   +199        0.496       
-11 C. Bedard               CHI  EDM  F    2.87  20.1  0.333   +200        0.458       
-12 S. Stamkos              NSH  STL  F    2.55  18.1   0.33   +203        0.426       
-13 B. Sennecke             ANA  WPG  F     2.3  20.2  0.328   +205         0.36       
-14 J. Snuggerud            STL  NSH  F    2.35  18.3  0.322   +210        0.377       
-15 T. Stützle              OTT  MTL  F    2.25  21.1  0.312   +220        0.348       
-16 N. Suzuki               MTL  OTT  F    2.65  20.5  0.305   +227        0.415       
-17 M. Scheifele            WPG  ANA  F    2.15  21.9  0.305   +228        0.309       
-18 M. Granlund             ANA  WPG  F     2.1  21.4  0.304   +229        0.322       
-19 D. Larkin               MTL  OTT  F    2.88  20.2  0.298   +235        0.454       
-20 S. Pinto                OTT  MTL  F     2.1  20.3  0.298   +236        0.319       
-21 E. Malkin               PIT  SJS  F     2.2  18.0  0.291   +243        0.359       
-22 D. Holloway             STL  NSH  F    2.75  17.3  0.286   +250        0.452       
-23 M. Beniers              SEA  BUF  F    2.25  18.9  0.271   +270        0.359       
-24 V. Podkolzin            EDM  CHI  F     1.7  18.0   0.27   +270        0.257       
-25 S. Crosby               PIT  SJS  F    1.85  19.5  0.268   +273        0.288       
+1  B. Hagel                TBL  CBJ  F    3.75  20.2  0.453   +121        0.606       
+2  J. Hughes               NJD  NYR  F     3.8  21.1  0.449   +123         0.62       
+3  N. MacKinnon            COL  NYI  F    3.26  20.3  0.407   +146        0.554       
+4  N. Kucherov             TBL  CBJ  F     3.3  20.2   0.37   +170        0.536       
+5  A. Lehkonen             COL  NYI  F     2.7  18.7  0.366   +173        0.455       
+6  J. Guentzel             TBL  CBJ  F     2.6  21.5  0.357   +180        0.415       
+7  A. Tuch                 WSH  VAN  F    2.35  19.2  0.325   +208        0.376       
+8  T. Meier                NJD  NYR  F     3.2  17.5  0.318   +215        0.526       
+9  M. Necas                COL  NYI  F     2.2  19.7  0.311   +222        0.358       
+10 B. Horvat               NYI  COL  F    2.65  20.9  0.297   +237        0.422       
+11 N. Kadri                COL  NYI  F     2.6  17.4  0.295   +239        0.436       
+12 J. Miller               NYR  NJD  F    2.45  20.0  0.289   +246        0.378       
+13 A. Fantilli             CBJ  TBL  F     2.8  20.0  0.282   +254        0.426       
+14 C. Coyle                CBJ  TBL  F    2.35  20.7  0.277   +261        0.346       
+15 R. Leonard              WSH  VAN  F    2.95  14.6  0.277   +261        0.486       
+16 B. Nelson               COL  NYI  F     2.0  18.3  0.272   +268        0.318       
+17 C. Brown                NJD  NYR  F    2.05  16.8   0.27   +270        0.315       
+18 B. Boeser               VAN  WSH  F     2.1  20.5  0.268   +273        0.304       
+19 M. Zibanejad            NYR  NJD  F    1.85  20.3  0.265   +277        0.264       
+20 P. Dorofeyev            NYR  NJD  F    2.84  16.8  0.262   +282        0.448       
+21 N. Hischier             NJD  NYR  F     2.2  18.3  0.259   +286        0.344       
+22 B. Jenner               WSH  VAN  F     2.2  15.6  0.253   +296        0.347       
+23 D. Strome               WSH  VAN  F    2.15  16.4  0.245   +309        0.337       
+24 T. Kartye               NYR  NJD  F    2.25  18.3  0.241   +315         0.34       
+25 M. Barzal               NYI  COL  F    2.36  17.6   0.24   +317        0.369       
 
-254 players, 6 games -> docs/index.html
-== parlays Mon Dec  7 04:21:18 UTC 2026 ==
-
-[core] fair +257 (27.976%)  (no book prices)
-   C. Gauthier     ANA sog3 73%         4.7 SOG/g · L5 4.2 · 19.5 min · PP 22% · vs WPG B (27.9)
-   M. Celebrini    SJS sog3 63%         3.95 SOG/g · L5 4.0 · 22.5 min · vs PIT B (27.6)
-   L. Draisaitl    EDM sog3 60%         3.55 SOG/g · L5 3.2 · 22.8 min · vs CHI A (30.4)
+169 players, 4 games -> docs/index.html
+== parlays Tue Dec  8 04:19:06 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
