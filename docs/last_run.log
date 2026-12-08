@@ -1,4 +1,4 @@
-== grade Tue Dec  8 04:18:52 UTC 2026 ==
+== grade Tue Dec  8 07:17:59 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,36 +13,32 @@ stack    3/9  P&L -3.01u
 TOTAL    13/83  P&L -33.48u
 
 === Record ===
-== board Tue Dec  8 04:18:52 UTC 2026 ==
+== board Tue Dec  8 07:17:59 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  B. Hagel                TBL  CBJ  F    3.75  20.2  0.453   +121        0.606       
-2  J. Hughes               NJD  NYR  F     3.8  21.1  0.449   +123         0.62       
-3  N. MacKinnon            COL  NYI  F    3.26  20.3  0.407   +146        0.554       
-4  N. Kucherov             TBL  CBJ  F     3.3  20.2   0.37   +170        0.536       
-5  A. Lehkonen             COL  NYI  F     2.7  18.7  0.366   +173        0.455       
-6  J. Guentzel             TBL  CBJ  F     2.6  21.5  0.357   +180        0.415       
-7  A. Tuch                 WSH  VAN  F    2.35  19.2  0.325   +208        0.376       
-8  T. Meier                NJD  NYR  F     3.2  17.5  0.318   +215        0.526       
-9  M. Necas                COL  NYI  F     2.2  19.7  0.311   +222        0.358       
-10 B. Horvat               NYI  COL  F    2.65  20.9  0.297   +237        0.422       
-11 N. Kadri                COL  NYI  F     2.6  17.4  0.295   +239        0.436       
-12 J. Miller               NYR  NJD  F    2.45  20.0  0.289   +246        0.378       
-13 A. Fantilli             CBJ  TBL  F     2.8  20.0  0.282   +254        0.426       
-14 C. Coyle                CBJ  TBL  F    2.35  20.7  0.277   +261        0.346       
-15 R. Leonard              WSH  VAN  F    2.95  14.6  0.277   +261        0.486       
-16 B. Nelson               COL  NYI  F     2.0  18.3  0.272   +268        0.318       
-17 C. Brown                NJD  NYR  F    2.05  16.8   0.27   +270        0.315       
-18 B. Boeser               VAN  WSH  F     2.1  20.5  0.268   +273        0.304       
-19 M. Zibanejad            NYR  NJD  F    1.85  20.3  0.265   +277        0.264       
-20 P. Dorofeyev            NYR  NJD  F    2.84  16.8  0.262   +282        0.448       
-21 N. Hischier             NJD  NYR  F     2.2  18.3  0.259   +286        0.344       
-22 B. Jenner               WSH  VAN  F     2.2  15.6  0.253   +296        0.347       
-23 D. Strome               WSH  VAN  F    2.15  16.4  0.245   +309        0.337       
-24 T. Kartye               NYR  NJD  F    2.25  18.3  0.241   +315         0.34       
-25 M. Barzal               NYI  COL  F    2.36  17.6   0.24   +317        0.369       
+1  C. Gauthier             ANA  OTT  F     4.6  19.4  0.526   -111        0.711       
+2  M. Celebrini            SJS  SEA  F    3.75  22.3  0.485   +106        0.618       
+3  L. Draisaitl            EDM  MIN  F    3.55  22.7  0.469   +113        0.551       
+4  K. Connor               WPG  PHI  F     3.8  22.1  0.442   +126        0.577       
+5  N. MacKinnon            COL  STL  F    3.26  20.3  0.402   +149        0.557       
+6  C. McDavid              EDM  MIN  F    2.85  23.8  0.393   +154        0.437       
+7  J. Eichel               VGK  MTL  F    3.05  21.5  0.375   +167        0.486       
+8  M. Boldy                MIN  EDM  F    3.05  21.3  0.375   +167        0.489       
+9  F. Forsberg             NSH  CGY  F     2.8  19.8  0.364   +174        0.461       
+10 C. Bedard               CHI  PIT  F    2.87  20.1  0.351   +185        0.463       
+11 R. Rakell               PIT  CHI  F    2.65  19.6   0.35   +186        0.447       
+12 A. Lehkonen             COL  STL  F     2.7  18.9  0.348   +187        0.458       
+13 D. Pastrnak             BOS  FLA  F     3.3  19.5   0.34   +194        0.517       
+14 S. Stamkos              NSH  CGY  F     2.5  18.2  0.337   +197        0.405       
+15 S. Aho                  CAR  NYR  F     2.6  19.9  0.335   +198        0.425       
+16 N. Suzuki               MTL  VGK  F     2.8  20.2  0.334   +200        0.435       
+17 J. Eriksson Ek          MIN  EDM  F    3.15  18.9  0.324   +208        0.506       
+18 D. Larkin               MTL  VGK  F    3.12  19.9  0.323   +209        0.489       
+19 S. Reinhart             FLA  BOS  F    2.75  20.0  0.321   +212        0.437       
+20 K. Kaprizov             MIN  EDM  F     2.2  21.7  0.313   +219        0.335       
+21 B. Sennecke             ANA  OTT  F    2.45  20.1  0.309   +224         0.38       
+22 J. Snuggerud            STL  COL  F    2.25  18.3  0.304   +229        0.342       
+23 N. Kadri                COL  STL  F    2.65  17.3  0.301   +232        0.448       
+24 J. Blake                CAR  NYR  F     2.6  17.9    0.3   +233        0.425       
+25 A. Svechnikov           CAR  NYR  F    2.65  17.5  0.297   +237        0.434       
 
-169 players, 4 games -> docs/index.html
-== parlays Tue Dec  8 04:19:06 UTC 2026 ==
-
-logged 0 tickets to parlays.csv
-page re-rendered with parlays
+419 players, 10 games -> docs/index.html
