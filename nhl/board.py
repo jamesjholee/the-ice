@@ -9,8 +9,8 @@ Book prices come from <out>/odds.json if present (written by `python -m nhl.odds
 import argparse, csv, json, os, sys
 from datetime import date, datetime, timezone, timedelta
 
-from .data import games_on, roster, dressed, et_today
-from .features import load_model, p_goal, p_sog_at_least, american, implied
+from .data import games_on, roster, dressed, et_today, has_started
+from .features import load_model, p_goal, p_sog_at_least, american, implied, tail_shrink
 from .history import build_history
 from .odds import norm, best
 from .store import add_pick, _read as read_picks
@@ -20,6 +20,9 @@ MARKETS = [("goal", "Anytime goal", "p_goal"), ("sog2", "2+ shots", "p_sog2"),
 # auto-pick thresholds: model minus book implied, in probability points
 EDGE_BAR = {"goal": 0.06, "sog2": 0.05, "sog3": 0.04, "sog4": 0.04}
 MAX_AUTO_PICKS = 8
+# Straight picks are logged only where the live legs proved calibrated (2+ and 3+ shots).
+# Goal and 4+ shots stay on the board but are not auto-picked until they prove out.
+AUTO_MARKETS = ("sog2", "sog3")
 
 
 def score_slate(d, overrides, min_games):
@@ -105,14 +108,34 @@ def join_odds(rows, odds_path):
     return js.get("meta", {})
 
 
-def auto_picks(rows, d):
-    """Rows where model beats the best book price by the market's bar. Returns picks list."""
-    existing = {(r["date"], str(r["pid"]), r["market"]) for r in read_picks()}
+def apply_tail_shrink(rows):
+    """Haircut the top end of P(goal) and P(4+ shots) (see features.tail_shrink). Runs after the
+    odds join so the book price can pull the number in too. Raw model values are kept in *_raw."""
+    for r in rows:
+        r["p_goal_raw"], r["p_sog4_raw"] = r["p_goal"], r["p_sog4"]
+        r["p_goal"] = round(tail_shrink(r["p_goal"], "goal", r.get("book_goal")), 3)
+        r["p_sog4"] = round(tail_shrink(r["p_sog4"], "sog4", r.get("book_sog4")), 3)
+        r["fair_goal"] = american(r["p_goal"])
+    rows.sort(key=lambda r: -r["p_goal"])
+
+
+def auto_picks(rows, d, live=None):
+    """Straight 2+/3+ shot picks where the model beats the best book price by the market's bar.
+    One pick per player (his best-edge line), never on a game that has started. Returns picks list."""
+    if live is None:
+        live = d == et_today()
+    logged = read_picks()
+    existing = {(r["date"], str(r["pid"]), r["market"]) for r in logged}
+    have_player = {str(r["pid"]) for r in logged if r["date"] == d.isoformat()}
     cands = []
     for r in rows:
-        if r.get("status") in ("OUT", "?"):
+        if r.get("status") in ("OUT", "?") or str(r["pid"]) in have_player:
+            continue
+        if live and has_started(r.get("start")):
             continue
         for m, _, pk in MARKETS:
+            if m not in AUTO_MARKETS:
+                continue
             px = r.get(f"book_{m}")
             if px == "" or px is None:
                 continue
@@ -120,8 +143,13 @@ def auto_picks(rows, d):
             if edge >= EDGE_BAR[m] and (d.isoformat(), str(r["pid"]), m) not in existing:
                 cands.append((edge, m, r, px))
     cands.sort(key=lambda t: -t[0])
-    picked = []
-    for edge, m, r, px in cands[:MAX_AUTO_PICKS]:
+    picked, seen = [], set()
+    for edge, m, r, px in cands:
+        if len(picked) == MAX_AUTO_PICKS:
+            break
+        if r["pid"] in seen:
+            continue
+        seen.add(r["pid"])
         line = {"goal": 0.5, "sog2": 1.5, "sog3": 2.5, "sog4": 3.5}[m]
         add_pick(d.isoformat(), r["pid"], r["name"], r["team"], r["opp"], m, line, int(px), 1.0,
                  r[{"goal": "p_goal", "sog2": "p_sog2", "sog3": "p_sog3", "sog4": "p_sog4"}[m]],
@@ -158,6 +186,7 @@ def main():
         json.dump(odds_meta, open(mp, "w"))
     elif os.path.exists(mp):
         os.remove(mp)
+    apply_tail_shrink(rows)
     picked = auto_picks(rows, d) if (a.auto_pick and odds_meta) else []
     todays_picks = [r for r in read_picks() if r["date"] == d.isoformat()]
 
