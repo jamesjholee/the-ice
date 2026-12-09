@@ -155,6 +155,31 @@ def p_sog_at_least(f, k, model=None):
     return p
 
 
+# ---- top-end haircut (Dec 9 2026) ----
+# Live parlay legs, Nov 3-Dec 8: anytime-goal legs the model put at 33-42% hit 30.6% (62 legs,
+# model avg 38.8%); 4+ shot legs it put at 35-52% hit 37.3% (67 legs, model avg 43.2%).
+# 2+ and 3+ shots were on the number (81% vs 80%, 62% vs 64%) and are left alone.
+# Half-strength correction on the part of the probability ABOVE the knee: continuous, keeps the
+# ranking, and does not touch the 20-30% tier the Oct live check found slightly under-predicted.
+# When a book price exists, also give back half of any edge the model still claims over it.
+# market -> (knee, keep): p' = knee + (p - knee) * keep for p > knee. Re-fit once 300+ legs are graded.
+TAIL = {"goal": (0.30, 0.5), "sog4": (0.33, 0.7)}
+
+
+def tail_shrink(p, market, book=None):
+    kk = TAIL.get(market)
+    if not kk:
+        return p
+    knee, keep = kk
+    if p > knee:
+        p = knee + (p - knee) * keep
+    if book not in ("", None):
+        over = p - implied(book)
+        if over > 0:
+            p -= 0.5 * over
+    return p
+
+
 def american(p):
     p = min(max(p, 0.0005), 0.99)
     return f"+{round(100 * (1 - p) / p)}" if p < 0.5 else f"-{round(100 * p / (1 - p))}"

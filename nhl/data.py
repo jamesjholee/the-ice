@@ -8,7 +8,7 @@ Endpoints (no key needed):
                                                       endpoint has no PP TOI field)
 """
 import json, os, sys, time
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import requests
@@ -21,6 +21,21 @@ def et_today():
     parlays.py (UTC-5) disagreed between 11pm and midnight EST, so Nov 9 tickets were built from
     the Nov 10 board and filed under Nov 9."""
     return datetime.now(ET).date()
+
+
+def has_started(start_iso, now=None):
+    """True once a game's scheduled start (ISO UTC, from the schedule) has passed. The Action's cron
+    drifts hours (the 4:45pm ET run has fired after 8pm), so anything logged for the public record
+    must skip games already under way."""
+    if not start_iso:
+        return False
+    try:
+        t = datetime.fromisoformat(str(start_iso).replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=timezone.utc)
+    return (now or datetime.now(timezone.utc)) >= t
 
 WEB = "https://api-web.nhle.com/v1"
 STATS = "https://api.nhle.com/stats/rest/en"

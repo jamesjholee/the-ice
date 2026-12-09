@@ -4,10 +4,14 @@ Ticket shapes (revised Nov 4 after the first graded night — shots legs went 6/
   core     3 x 3+ shots, three games, P >= .60, best edge first
   core2    3 x 3+ shots from three other games, P >= .55
   stack    3 x 2+ shots, one team's forwards, P >= .75 — same-game, positively correlated
-  ladder4  4 x 4+ shots, four games, P >= .35
+  ladder4  4 x 4+ shots, four games, P >= .35 — lottery, 0.1u
   shots6   6 x 2+ shots, six games, P >= .75 — the shots-only longshot
-  goals4   4 x anytime goal, four games, 0.33-0.42 band, 3.0+ SOG/g forwards only — the one goal ticket
-  No player appears on more than two tickets a night.
+  goals4   4 x anytime goal, four games, 0.33-0.42 band, 3.0+ SOG/g forwards only — lottery, 0.1u
+  No player appears on more than ONE ticket a night, and no leg is taken from a game that has started.
+
+Revised Dec 9 after 84 graded tickets (13-71, -34.5u): the lottery tickets (goals4 / ladder4) were
+33 of the tickets and -22.3u at a full unit each, and the same four or five shooters sat on
+three tickets a night. Lottery tickets now stake 0.1u; one ticket per player.
 
 Pricing: fair = product of model probs (independent) → American. Book = product of the
 best book price per leg when every leg has one; else blank. Edge = (book_implied vs fair).
@@ -22,7 +26,7 @@ from collections import defaultdict
 from itertools import combinations
 
 from .features import american, implied
-from .data import et_today
+from .data import et_today, has_started
 
 PARLAYS = os.environ.get("NHL_PARLAYS", "parlays.csv")
 FIELDS = ["id", "date", "kind", "legs", "n_legs", "fair_p", "fair_odds", "book_odds", "book_p", "stake",
@@ -31,8 +35,13 @@ MK = {"goal": "p_goal", "sog2": "p_sog2", "sog3": "p_sog3", "sog4": "p_sog4"}
 LINE = {"goal": 0.5, "sog2": 1.5, "sog3": 2.5, "sog4": 3.5}
 
 
-def _eligible(rows):
-    return [r for r in rows if r.get("status") not in ("OUT", "?")]
+# units staked per ticket kind (anything not listed is 1.0)
+STAKE = {"goals4": 0.1, "ladder4": 0.1}
+
+
+def _eligible(rows, live=False):
+    return [r for r in rows if r.get("status") not in ("OUT", "?")
+            and not (live and has_started(r.get("start")))]
 
 
 def _book(r, m):
@@ -80,11 +89,13 @@ def _pace(rows):
     return {k: sum(sf + sa for _, sf, sa in s) for k, s in g.items()}
 
 
-MAX_USES = 2   # no player anchors more than two tickets a night (Nov 3: Hagel sank four)
+MAX_USES = 1   # one ticket per player a night (Nov 3: Hagel sank four; Nov 23-Dec 8: the same
+               # four shooters on core + ladder4 + shots6 turned one quiet night into three losses)
 
 
-def build(rows):
-    el = _eligible(rows)
+def build(rows, live=False):
+    """live=True (today's slate) drops players whose game has already started."""
+    el = _eligible(rows, live)
     for r in el:
         for m in MK:
             r[MK[m]] = float(r[MK[m]])
@@ -166,7 +177,8 @@ def build(rows):
     out = []
     for kind, legs in tickets:
         fair_p, book_odds, book_p = _price(legs)
-        out.append(dict(kind=kind, legs=legs, fair_p=fair_p, fair_odds=american(fair_p), book_odds=book_odds, book_p=book_p))
+        out.append(dict(kind=kind, legs=legs, fair_p=fair_p, fair_odds=american(fair_p), book_odds=book_odds, book_p=book_p,
+                        stake=STAKE.get(kind, 1.0)))
     return out
 
 
@@ -209,7 +221,7 @@ def log(tickets, date):
         legs = "|".join(f"{l['pid']}:{l['name']}:{l['market']}:{l['line']}:{l['book'] if l['book'] is not None else ''}:{l['p']:.3f}" for l in t["legs"])
         rows.append(dict(id=nid, date=date, kind=t["kind"], legs=legs, n_legs=len(t["legs"]), fair_p=f"{t['fair_p']:.5f}",
                          fair_odds=t["fair_odds"], book_odds=t["book_odds"] if t["book_odds"] is not None else "",
-                         book_p=f"{t['book_p']:.5f}" if t["book_p"] else "", stake=1.0, result="", pnl="", note=""))
+                         book_p=f"{t['book_p']:.5f}" if t["book_p"] else "", stake=t.get("stake", 1.0), result="", pnl="", note=""))
         added.append(t); nid += 1
     _write(rows)
     return added
@@ -271,7 +283,7 @@ def discord(tickets, rows_by_pid, date, url):
     import requests
     lines = [f"**the-ice · {date} · model parlays**"]
     for t in tickets:
-        hdr = f"\n**{t['kind']}** · {len(t['legs'])} legs · fair {t['fair_odds']}"
+        hdr = f"\n**{t['kind']}** · {len(t['legs'])} legs · {t.get('stake', 1.0)}u · fair {t['fair_odds']}"
         if t["book_odds"] is not None:
             edge = t["fair_p"] / t["book_p"]
             hdr += f" · book **{t['book_odds']:+d}** ({'%.1fx' % edge} vs fair)"
@@ -299,9 +311,9 @@ def main():
     for r in rows:
         r["pid"] = int(r["pid"])
     by_pid = {r["pid"]: r for r in rows}
-    tickets = build(rows)
+    tickets = build(rows, live=(d == et_today().isoformat()))
     for t in tickets:
-        print(f"\n[{t['kind']}] fair {t['fair_odds']} ({t['fair_p']:.3%})" + (f"  book {t['book_odds']:+d}  ({t['fair_p']/t['book_p']:.2f}x fair)" if t["book_odds"] is not None else "  (no book prices)"))
+        print(f"\n[{t['kind']}] {t['stake']}u fair {t['fair_odds']} ({t['fair_p']:.3%})" + (f"  book {t['book_odds']:+d}  ({t['fair_p']/t['book_p']:.2f}x fair)" if t["book_odds"] is not None else "  (no book prices)"))
         for l in t["legs"]:
             print(f"   {l['name']:<16}{l['team']:<4}{l['market']:<5}{l['p']:.0%}  {('@%+d' % l['book']) if l['book'] is not None else '':<6} {why(l, by_pid)}")
     if a.log:
