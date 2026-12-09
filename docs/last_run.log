@@ -1,4 +1,4 @@
-== grade Tue Dec  8 08:19:06 UTC 2026 ==
+== grade Wed Dec  9 01:17:05 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/83  P&L -33.48u
 
 === Record ===
-== board Tue Dec  8 08:19:06 UTC 2026 ==
+== board Wed Dec  9 01:17:05 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. Gauthier             ANA  OTT  F     4.6  19.4  0.526   -111        0.711       
 2  M. Celebrini            SJS  SEA  F    3.75  22.3  0.485   +106        0.618       
@@ -41,4 +41,13 @@ TOTAL    13/83  P&L -33.48u
 24 J. Blake                CAR  NYR  F     2.6  17.9    0.3   +233        0.425       
 25 A. Svechnikov           CAR  NYR  F    2.65  17.5  0.297   +237        0.434       
 
-419 players, 10 games -> docs/index.html
+418 players, 10 games -> docs/index.html
+== parlays Wed Dec  9 01:17:41 UTC 2026 ==
+
+[core2] fair +294 (25.353%)  (no book prices)
+   C. Gauthier     ANA sog3 71%         4.6 SOG/g · L5 4.2 · 19.4 min · PP 22% · vs OTT C (26.9)
+   M. Celebrini    SJS sog3 62%         3.75 SOG/g · L5 3.2 · 22.3 min · vs SEA B (28.9)
+   K. Connor       WPG sog3 58%         3.8 SOG/g · L5 2.8 · 22.1 min · vs PHI C (24.3)
+
+logged 1 tickets to parlays.csv
+page re-rendered with parlays
