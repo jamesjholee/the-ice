@@ -1,53 +1,45 @@
-== grade Wed Dec  9 01:17:05 UTC 2026 ==
+== grade Wed Dec  9 06:10:14 UTC 2026 ==
 nothing to grade
+graded 1 parlay tickets
 
 === Parlays ===
 core     4/18  P&L -4.90u
-core2    2/12  P&L -2.58u
+core2    2/13  P&L -3.58u
 goals4   0/15  P&L -15.00u
 goals6   0/1  P&L -1.00u
 ladder4  1/17  P&L -6.31u
 mix      0/1  P&L -1.00u
 shots6   3/10  P&L +0.32u
 stack    3/9  P&L -3.01u
-TOTAL    13/83  P&L -33.48u
+TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Wed Dec  9 01:17:05 UTC 2026 ==
+== board Wed Dec  9 06:10:15 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  C. Gauthier             ANA  OTT  F     4.6  19.4  0.526   -111        0.711       
-2  M. Celebrini            SJS  SEA  F    3.75  22.3  0.485   +106        0.618       
-3  L. Draisaitl            EDM  MIN  F    3.55  22.7  0.469   +113        0.551       
-4  K. Connor               WPG  PHI  F     3.8  22.1  0.442   +126        0.577       
-5  N. MacKinnon            COL  STL  F    3.26  20.3  0.402   +149        0.557       
-6  C. McDavid              EDM  MIN  F    2.85  23.8  0.393   +154        0.437       
-7  J. Eichel               VGK  MTL  F    3.05  21.5  0.375   +167        0.486       
-8  M. Boldy                MIN  EDM  F    3.05  21.3  0.375   +167        0.489       
-9  F. Forsberg             NSH  CGY  F     2.8  19.8  0.364   +174        0.461       
-10 C. Bedard               CHI  PIT  F    2.87  20.1  0.351   +185        0.463       
-11 R. Rakell               PIT  CHI  F    2.65  19.6   0.35   +186        0.447       
-12 A. Lehkonen             COL  STL  F     2.7  18.9  0.348   +187        0.458       
-13 D. Pastrnak             BOS  FLA  F     3.3  19.5   0.34   +194        0.517       
-14 S. Stamkos              NSH  CGY  F     2.5  18.2  0.337   +197        0.405       
-15 S. Aho                  CAR  NYR  F     2.6  19.9  0.335   +198        0.425       
-16 N. Suzuki               MTL  VGK  F     2.8  20.2  0.334   +200        0.435       
-17 J. Eriksson Ek          MIN  EDM  F    3.15  18.9  0.324   +208        0.506       
-18 D. Larkin               MTL  VGK  F    3.12  19.9  0.323   +209        0.489       
-19 S. Reinhart             FLA  BOS  F    2.75  20.0  0.321   +212        0.437       
-20 K. Kaprizov             MIN  EDM  F     2.2  21.7  0.313   +219        0.335       
-21 B. Sennecke             ANA  OTT  F    2.45  20.1  0.309   +224         0.38       
-22 J. Snuggerud            STL  COL  F    2.25  18.3  0.304   +229        0.342       
-23 N. Kadri                COL  STL  F    2.65  17.3  0.301   +232        0.448       
-24 J. Blake                CAR  NYR  F     2.6  17.9    0.3   +233        0.425       
-25 A. Svechnikov           CAR  NYR  F    2.65  17.5  0.297   +237        0.434       
+1  M. Celebrini            SJS  LAK  F     3.7  22.3  0.448   +123        0.599       
+2  J. Hughes               NJD  DET  F    3.95  21.0  0.414   +142          0.6       
+3  J. Robertson            DAL  TOR  F     3.4  19.7  0.401   +149         0.56       
+4  A. Laferriere           LAK  SJS  F     3.7  20.2  0.394   +154        0.619       
+5  A. Panarin              LAK  SJS  F     2.9  20.8  0.382   +162        0.487       
+6  W. Johnston             DAL  TOR  F    2.95  19.4  0.351   +185        0.484       
+7  A. Kempe                LAK  SJS  F     2.9  19.1   0.33   +203        0.487       
+8  A. Matthews             TOR  DAL  F    3.05  20.3  0.313   +220        0.461       
+9  M. Rantanen             DAL  TOR  F    2.05  20.0   0.31   +223        0.316       
+10 T. Meier                NJD  DET  F    3.25  17.6  0.294   +240        0.495       
+11 Q. Byfield              LAK  SJS  F    2.25  19.2  0.289   +246        0.365       
+12 A. DeBrincat            DET  NJD  F    3.15  19.2  0.288   +248        0.506       
+13 L. Raymond              DET  NJD  F     2.3  19.0  0.285   +251        0.354       
+14 V. Arvidsson            DET  NJD  F    2.95  17.2  0.256   +291        0.472       
+15 A. Wennberg             SJS  LAK  F     1.8  19.6   0.25   +300        0.261       
+16 C. Brown                NJD  DET  F     2.1  16.8  0.249   +301        0.295       
+17 E. Finnie               DET  NJD  F    1.95  18.5  0.244   +310        0.286       
+18 N. Hischier             NJD  DET  F     2.1  18.3   0.24   +316        0.295       
+19 I. Stenberg             SJS  LAK  F    1.85  17.5  0.238   +320        0.271       
+20 K. Marchenko            TOR  DAL  F    2.35  17.2  0.236   +324         0.34       
+21 W. Smith                SJS  LAK  F    2.05  18.1  0.236   +324        0.311       
+22 J. Roslovic             TOR  DAL  F     2.3  17.6  0.225   +345         0.33       
+23 W. Nylander             TOR  DAL  F     2.1  18.7   0.22   +354        0.294       
+24 T. Moore                LAK  SJS  F    2.05  15.4   0.22   +355        0.325       
+25 A. Copp                 DET  NJD  F    1.55  18.8  0.215   +366        0.208       
 
-418 players, 10 games -> docs/index.html
-== parlays Wed Dec  9 01:17:41 UTC 2026 ==
-
-[core2] fair +294 (25.353%)  (no book prices)
-   C. Gauthier     ANA sog3 71%         4.6 SOG/g · L5 4.2 · 19.4 min · PP 22% · vs OTT C (26.9)
-   M. Celebrini    SJS sog3 62%         3.75 SOG/g · L5 3.2 · 22.3 min · vs SEA B (28.9)
-   K. Connor       WPG sog3 58%         3.8 SOG/g · L5 2.8 · 22.1 min · vs PHI C (24.3)
-
-logged 1 tickets to parlays.csv
-page re-rendered with parlays
+123 players, 3 games -> docs/index.html
