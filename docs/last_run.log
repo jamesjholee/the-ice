@@ -1,4 +1,4 @@
-== grade Wed Dec  9 07:44:58 UTC 2026 ==
+== grade Thu Dec 10 05:41:03 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,32 +13,32 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Wed Dec  9 07:44:59 UTC 2026 ==
+== board Thu Dec 10 05:41:03 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  M. Celebrini            SJS  LAK  F     3.7  22.3  0.448   +123        0.599       
-2  J. Hughes               NJD  DET  F    3.95  21.0  0.414   +142          0.6       
-3  J. Robertson            DAL  TOR  F     3.4  19.7  0.401   +149         0.56       
-4  A. Laferriere           LAK  SJS  F     3.7  20.2  0.394   +154        0.619       
-5  A. Panarin              LAK  SJS  F     2.9  20.8  0.382   +162        0.487       
-6  W. Johnston             DAL  TOR  F    2.95  19.4  0.351   +185        0.484       
-7  A. Kempe                LAK  SJS  F     2.9  19.1   0.33   +203        0.487       
-8  A. Matthews             TOR  DAL  F    3.05  20.3  0.313   +220        0.461       
-9  M. Rantanen             DAL  TOR  F    2.05  20.0   0.31   +223        0.316       
-10 T. Meier                NJD  DET  F    3.25  17.6  0.294   +240        0.495       
-11 Q. Byfield              LAK  SJS  F    2.25  19.2  0.289   +246        0.365       
-12 A. DeBrincat            DET  NJD  F    3.15  19.2  0.288   +248        0.506       
-13 L. Raymond              DET  NJD  F     2.3  19.0  0.285   +251        0.354       
-14 V. Arvidsson            DET  NJD  F    2.95  17.2  0.256   +291        0.472       
-15 A. Wennberg             SJS  LAK  F     1.8  19.6   0.25   +300        0.261       
-16 C. Brown                NJD  DET  F     2.1  16.8  0.249   +301        0.295       
-17 E. Finnie               DET  NJD  F    1.95  18.5  0.244   +310        0.286       
-18 N. Hischier             NJD  DET  F     2.1  18.3   0.24   +316        0.295       
-19 I. Stenberg             SJS  LAK  F    1.85  17.5  0.238   +320        0.271       
-20 K. Marchenko            TOR  DAL  F    2.35  17.2  0.236   +324         0.34       
-21 W. Smith                SJS  LAK  F    2.05  18.1  0.236   +324        0.311       
-22 J. Roslovic             TOR  DAL  F     2.3  17.6  0.225   +345         0.33       
-23 W. Nylander             TOR  DAL  F     2.1  18.7   0.22   +354        0.294       
-24 T. Moore                LAK  SJS  F    2.05  15.4   0.22   +355        0.325       
-25 A. Copp                 DET  NJD  F    1.55  18.8  0.215   +366        0.208       
+1  C. Gauthier             ANA  MTL  F     4.5  19.5  0.411   +143        0.689       
+2  L. Draisaitl            EDM  BUF  F    3.55  22.7  0.404   +148        0.586       
+3  K. Connor               WPG  CHI  F     3.7  22.3  0.396   +153        0.621       
+4  B. Hagel                TBL  BOS  F    3.75  20.2  0.382   +162        0.607       
+5  C. McDavid              EDM  BUF  F     2.8  24.0   0.37   +170         0.46       
+6  J. Guentzel             TBL  BOS  F    2.75  21.7   0.34   +194        0.443       
+7  N. Kucherov             TBL  BOS  F     3.3  20.2   0.34   +194        0.537       
+8  M. Boldy                MIN  CBJ  F     2.9  21.1  0.338   +196        0.475       
+9  F. Forsberg             NSH  VAN  F    2.95  20.0  0.334   +199        0.481       
+10 M. Scheifele            WPG  CHI  F     2.1  22.0  0.327   +206        0.337       
+11 D. Larkin               MTL  ANA  F    3.28  19.8  0.325   +208        0.498       
+12 L. Cooley               UTA  STL  F    2.15  19.2  0.324   +209        0.353       
+13 J. Eichel               VGK  OTT  F    3.15  21.7  0.324   +209        0.501       
+14 T. Thompson             BUF  EDM  F     3.0  19.7  0.323   +210        0.478       
+15 C. Bedard               CHI  WPG  F    2.87  20.1  0.321   +212         0.47       
+16 Z. Benson               BUF  EDM  F     2.9  20.6  0.318   +214        0.461       
+17 N. Suzuki               MTL  ANA  F     2.7  20.1  0.316   +216        0.402       
+18 S. Stamkos              NSH  VAN  F    2.45  18.2  0.315   +217         0.39       
+19 S. Reinhart             FLA  PIT  F     2.7  19.9  0.314   +218        0.431       
+20 J. Farabee              CGY  NYI  F     2.9  19.0  0.314   +218        0.495       
+21 J. Snuggerud            STL  UTA  F    2.25  18.1  0.314   +218        0.347       
+22 A. Tuch                 WSH  SEA  F     2.3  19.3  0.313   +219        0.369       
+23 B. Tkachuk              FLA  PIT  F    3.25  16.5  0.312   +221        0.526       
+24 J. Quinn                BUF  EDM  F    3.05  18.3   0.31   +223        0.486       
+25 D. Pastrnak             BOS  TBL  F     3.1  19.6  0.307   +226         0.47       
 
-123 players, 3 games -> docs/index.html
+463 players, 11 games -> docs/index.html
