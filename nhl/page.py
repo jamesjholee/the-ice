@@ -29,9 +29,9 @@ h3{font-size:12px;font-weight:600;color:var(--faint);letter-spacing:.04em;margin
 .muted{color:var(--faint)} .dim{color:var(--dim)} .pos{color:var(--gain)} .neg{color:var(--loss)}
 .bar{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap;margin:var(--s3) 0}
 .seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:2px}
-.seg button{border:0;background:transparent;color:var(--dim);padding:6px 11px;border-radius:var(--r-sm);cursor:pointer;font-weight:500;transition:background var(--quick) var(--ease),color var(--quick) var(--ease)}
+.seg button{border:0;background:transparent;color:var(--dim);padding:8px 12px;min-height:36px;border-radius:var(--r-sm);cursor:pointer;font-weight:500;transition:background var(--quick) var(--ease),color var(--quick) var(--ease)}
 .seg button:hover{color:var(--paint)} .seg button.on{background:var(--raise-2);color:var(--paint)}
-input[type=search]{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:7px 9px;color:var(--paint);min-width:180px} input[type=search]:focus{border-color:var(--bulb);outline:none}
+input[type=search]{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:9px 11px;min-height:40px;color:var(--paint);min-width:180px} input[type=search]:focus{border-color:var(--bulb);outline:none}
 .games{display:flex;gap:var(--s2);overflow-x:auto;padding-bottom:var(--s2)}
 .game{flex:0 0 auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:9px 11px;cursor:pointer;min-width:122px;text-align:left;color:inherit;transition:border-color var(--quick) var(--ease)}
 .game:hover{border-color:var(--line-strong)} .game.on{border-color:var(--bulb)}
@@ -39,30 +39,31 @@ input[type=search]{background:var(--surface);border:1px solid var(--line);border
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-bottom:var(--s3);overflow:hidden}
 .panel>.head{display:flex;align-items:center;gap:var(--s2);padding:11px 15px} .panel>.body{padding:0 15px 13px;border-top:1px solid var(--line)}
 .pick-row{display:grid;grid-template-columns:66px 1fr auto;gap:var(--s3);align-items:start;padding:11px 0;border-bottom:1px solid var(--line)} .pick-row:last-child{border-bottom:0}
-.tier{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 0;text-align:center;border-radius:var(--r-sm);min-width:54px;display:inline-block}
+.tier{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 0;text-align:center;border-radius:var(--r-sm);min-width:54px;display:inline-block}
 .tier.bet{background:var(--bulb);color:var(--on-bulb)} .tier.lean{background:var(--bulb-dim);color:var(--bulb)} .tier.pass{background:var(--raise-2);color:var(--faint)} .tier.out{background:var(--loss-dim);color:var(--loss)}
 .pick-row .who{font-weight:600} .pick-row .why{color:var(--dim);margin-top:3px}
-.sig{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px} .sig span{font-size:11px;padding:2px 7px;border-radius:var(--r-sm);background:var(--raise);color:var(--faint)}
+.sig{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px} .sig span{font-size:12px;padding:3px 8px;border-radius:var(--r-sm);background:var(--raise);color:var(--faint)}
 .sig span.ok{color:var(--gain);background:var(--gain-dim)} .sig span.no{color:var(--loss);background:var(--loss-dim)}
+.pick-row .legs{grid-column:2/-1;margin-top:2px} .leg{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:7px 0;border-top:1px solid var(--line);font-size:13px} .leg .pct{font-weight:600;font-variant-numeric:tabular-nums} .leg .ctx{grid-column:1/-1;color:var(--faint);font-size:12px}
 .pick-row .price{text-align:right} .pick-row .price b{font-size:17px;font-family:var(--display)}
 .tablewrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:auto}
 table{border-collapse:collapse;width:100%}
-th{position:sticky;top:0;z-index:3;background:var(--surface);font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--faint);text-align:right;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none;text-transform:uppercase}
+th{position:sticky;top:0;z-index:3;background:var(--surface);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--faint);text-align:right;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none;text-transform:uppercase}
 th.l,td.l{text-align:left} th.sorted{color:var(--paint)} th.sorted::after{content:" ↓";color:var(--bulb)}
 td{padding:10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-tr.row{cursor:pointer;transition:background var(--quick) var(--ease)} tr.row:hover td,tr.row.open td{background:var(--raise)}
+tr.row:focus-visible{outline-offset:-2px} tr.row{cursor:pointer;transition:background var(--quick) var(--ease)} tr.row:hover td,tr.row.open td{background:var(--raise)}
 tbody tr.row:nth-child(-n+14){animation:rise var(--settle) var(--ease) backwards}
 .player{font-weight:600} .player small{color:var(--faint);font-weight:400;margin-left:6px}
-.tag{font-size:10px;padding:1px 5px;border-radius:var(--r-sm);background:var(--raise-2);color:var(--faint);margin-left:6px;vertical-align:middle;text-transform:uppercase;letter-spacing:.04em}
+.tag{font-size:12px;padding:1px 6px;border-radius:var(--r-sm);background:var(--raise-2);color:var(--faint);margin-left:6px;vertical-align:middle;text-transform:uppercase;letter-spacing:.04em}
 .tag.out{background:var(--loss-dim);color:var(--loss)} .tag.q{background:var(--warn-dim);color:var(--warn)} .tag.in{background:var(--gain-dim);color:var(--gain)}
 tr.dim td{opacity:.4}
 .p{display:inline-block;min-width:54px;text-align:center;padding:3px 8px;border-radius:var(--r-sm);font-weight:700;font-size:15px}
 .h1{background:var(--raise-2);color:var(--dim)} .h2{background:var(--raise-2);color:var(--paint)} .h3{background:var(--bulb-dim);color:var(--bulb)} .h4{background:var(--bulb-dim);color:var(--bulb)} .h5{background:var(--bulb);color:var(--on-bulb)}
 .edge{font-weight:600} .edge.pos{color:var(--gain)} .edge.neg{color:var(--loss)}
-.match{font-size:11px;padding:2px 7px;border-radius:var(--r-sm);background:var(--raise-2);color:var(--faint);font-weight:700}
+.match{font-size:12px;padding:3px 8px;border-radius:var(--r-sm);background:var(--raise-2);color:var(--faint);font-weight:700}
 .match.fav{color:var(--gain);background:var(--gain-dim)} .match.unfav{color:var(--loss);background:var(--loss-dim)}
-.odds{width:70px;text-align:right;background:var(--raise);border:1px solid var(--line);border-radius:var(--r-sm);padding:4px 6px;color:var(--paint)} .odds:focus{border-color:var(--bulb);outline:none}
-.book{font-size:10px;color:var(--faint);margin-left:4px;letter-spacing:.03em}
+.odds{width:72px;text-align:right;background:var(--raise);border:1px solid var(--line);border-radius:var(--r-sm);padding:6px 8px;color:var(--paint)} .odds:focus{border-color:var(--bulb);outline:none}
+.book{font-size:12px;color:var(--faint);margin-left:4px;letter-spacing:.03em}
 .up{color:var(--gain)} .dn{color:var(--loss)} .fl{color:var(--faint)}
 .detail td{background:var(--raise);white-space:normal;text-align:left;padding:14px 15px}
 .verdict{font-weight:600;font-size:15px;margin-bottom:9px}
@@ -83,7 +84,7 @@ tr.dim td{opacity:.4}
 .card-num{text-align:right} .card-num .p{font-size:20px}
 .card-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:11px;color:var(--dim);font-size:13px}
 .sources{font-size:12px;color:var(--faint);padding:14px 0 0}
-@media(max-width:860px){.two{grid-template-columns:1fr}.tablewrap{display:none}.cards{display:flex}.top .right{display:none}}
+@media(max-width:860px){.two{grid-template-columns:1fr}.tablewrap{display:none}.cards{display:flex}.top .right{display:none}.pick-row .legs{grid-column:1/-1}.seg{max-width:100%;overflow-x:auto}.seg button{min-height:44px;white-space:nowrap}.bar input[type=search]{flex:1 1 100%;min-height:44px}.odds{min-height:40px}.game{min-height:56px}}
 :focus-visible{outline:2px solid var(--bulb);outline-offset:2px} ::selection{background:var(--bulb);color:var(--on-bulb)} input{caret-color:var(--bulb)}
 """
 
@@ -163,10 +164,14 @@ def _parlays_html(out_dir, rows_by_pid):
         tier = "lean" if long else "bet"
         price = f"<b>{bo:+d}</b><div class='muted'>fair {t['fair_odds']}</div>" if bo is not None else f"<b>{t['fair_odds']}</b><div class='muted'>fair · no book</div>"
         overlay = f" · book pays <span class='pos'>{fp/float(bp):.1f}×</span> fair" if bo is not None and bp else ""
-        legs = "".join(f"<div class='stat'><span class='stat-l'><b style='color:var(--paint)'>{l['name']}</b> <span class='muted'>{l['team']}</span> {MK[l['market']]}"
-                       f"{(' @ %+d' % l['book']) if l.get('book') is not None else ''}</span><span class='stat-v'>{float(l['p']):.0%} <span class='muted' style='font-weight:400'>{why(l, rows_by_pid)}</span></span></div>" for l in t["legs"])
+        def _leg(l):
+            ctx = why(l, rows_by_pid)
+            book = (" @ %+d" % l["book"]) if l.get("book") is not None else ""
+            return (f"<div class='leg'><span><b>{l['name']}</b> <span class='muted'>{l['team']}</span> {MK[l['market']]}{book}</span>"
+                    f"<span class='pct'>{float(l['p']):.0%}</span>" + (f"<span class='ctx'>{ctx}</span>" if ctx else "") + "</div>")
+        legs = "".join(_leg(l) for l in t["legs"])
         body += (f"<div class='pick-row'><span class='tier {tier}'>{'long' if long else 'play'}</span><div><div class='who'>{NAMES.get(t['kind'], t['kind'])}</div>"
-                 f"<div class='why'>{len(t['legs'])} legs · model {fp:.2%} to hit{overlay}</div><div style='margin-top:8px'>{legs}</div></div><div class='price'>{price}</div></div>")
+                 f"<div class='why'>{len(t['legs'])} legs · model {fp:.2%} to hit{overlay}</div></div><div class='price'>{price}</div><div class='legs'>{legs}</div></div>")
     pr = parlay_record()
     rec = f"<span class='muted'>{pr['total'][1]}/{pr['total'][0]} hit · {pr['total'][2]:+.1f}u</span>" if pr else "<span class='muted'>built from the board each evening, graded next morning</span>"
     return f"<div class='panel'><div class='head'><h2>Parlays</h2>{rec}</div><div class='body'>{body}</div></div>"
@@ -195,7 +200,7 @@ def render(rows, games, d, odds_meta, todays_picks, out_dir="docs"):
 {_parlays_html(out_dir, by_pid)}
 <div class="gh"><h2>Board</h2><span class="muted">{len(games)} games · {len(rows)} players</span></div>
 <div class="games" id="strip"><button class="game on" data-g=""><b>All games</b><small>{len(games)} tonight</small></button>{strip}</div>
-<div class="bar"><div class="seg" id="mseg">{seg_m}</div><div class="seg" id="vseg"><button class="on" data-v="edge">By edge</button><button data-v="model">By model</button><button data-v="games">By game</button></div><input type="search" id="q" placeholder="Search player"></div>
+<div class="bar"><div class="seg" id="mseg" role="group" aria-label="Market">{seg_m}</div><div class="seg" id="vseg" role="group" aria-label="Sort"><button class="on" data-v="edge">By edge</button><button data-v="model">By model</button><button data-v="games">By game</button></div><input type="search" id="q" placeholder="Search player" aria-label="Search player"></div>
 <div id="board"></div>
 <div class="panel howto" style="margin-top:18px"><div class="head"><h2>How to read it</h2></div><div class="body">
 <p><b>Edge</b> is the only column that says bet or don't: model probability minus what the book's price implies. Bar is +4 on shot lines, +6 on anytime goal. Negative edge means the book likes him more than the model does — pass, however good the player.</p>
@@ -221,20 +226,21 @@ function filt(){{return rows.filter(r=>(!game||r.game===game)&&(!q||r.name.toLow
 function sorter(a,b){{if(view==='edge')return((b._e==null?-999:b._e)-(a._e==null?-999:a._e))||(b._p-a._p);return b._p-a._p}}
 const head=()=>`<thead><tr><th class="l">Player</th><th class="l">Game</th><th>TOI</th><th>SOG/G</th><th>L5</th><th>Form</th><th>Matchup</th><th>Model</th><th>Fair</th><th>Book</th><th>Edge</th></tr></thead>`;
 function row(r,i){{const f=FORM[market];const form=f?Math.round(r[f]*100)+'%':'—';const g=grade(r.opp_sa);const e=r._e;
- return `<tr class="row ${{open===r.pid?'open':''}} ${{r.status==='OUT'?'dim':''}}" data-pid="${{r.pid}}"><td class="l"><span class="player">${{r.name}}<small>${{r.team}} ${{r.pos}}</small></span>${{statusTag(r)}}</td><td class="l muted">${{r.game}} ${{r.et}}</td><td>${{r.toi}}</td><td>${{r.sog_pg}}</td><td>${{r.sog_l5}} ${{trend(r)}}</td><td>${{form}}</td><td><span class="match ${{g==='A'?'fav':g==='C'?'unfav':''}}">${{g}} ${{r.opp_sa}}</span></td><td><span class="p ${{tierCls(r._p)}}">${{Math.round(r._p*100)}}%</span></td><td class="muted">${{fair(r._p)}}</td><td><input class="odds" value="${{am(r._o)}}" data-k="${{r.pid+market}}" placeholder="—"><span class="book">${{r._bk}}</span></td><td class="edge ${{e==null?'':e>=0?'pos':'neg'}}">${{e==null?'—':(e>0?'+':'')+e.toFixed(1)}}</td></tr>`+(open===r.pid?detail(r):'')}}
+ return `<tr class="row ${{open===r.pid?'open':''}} ${{r.status==='OUT'?'dim':''}}" data-pid="${{r.pid}}" tabindex="0" aria-expanded="${{open===r.pid}}"><td class="l"><span class="player">${{r.name}}<small>${{r.team}} ${{r.pos}}</small></span>${{statusTag(r)}}</td><td class="l muted">${{r.game}} ${{r.et}}</td><td>${{r.toi}}</td><td>${{r.sog_pg}}</td><td>${{r.sog_l5}} ${{trend(r)}}</td><td>${{form}}</td><td><span class="match ${{g==='A'?'fav':g==='C'?'unfav':''}}">${{g}} ${{r.opp_sa}}</span></td><td><span class="p ${{tierCls(r._p)}}">${{Math.round(r._p*100)}}%</span></td><td class="muted">${{fair(r._p)}}</td><td><input class="odds" inputmode="numeric" aria-label="Book price for ${{r.name}}" value="${{am(r._o)}}" data-k="${{r.pid+market}}" placeholder="—"><span class="book">${{r._bk}}</span></td><td class="edge ${{e==null?'':e>=0?'pos':'neg'}}">${{e==null?'—':(e>0?'+':'')+e.toFixed(1)}}</td></tr>`+(open===r.pid?detail(r):'')}}
 function detail(r){{const [t,why]=verdict(r);const g=grade(r.opp_sa);
  return `<tr class="detail"><td colspan="11"><div class="verdict"><span class="tier ${{t}}">${{t}}</span> &nbsp;${{why}}</div><div class="grid">
  <div class="block"><h3>Volume</h3><div class="stat"><span class="stat-l">Shots/game, last 20</span><span class="stat-v">${{r.sog_pg}}</span></div><div class="stat"><span class="stat-l">Last 5</span><span class="stat-v">${{r.sog_l5}} ${{trend(r)}}</span></div><div class="stat"><span class="stat-l">Last 10</span><span class="stat-v">${{r.sog_l10}}</span></div><div class="stat"><span class="stat-l">Ice time</span><span class="stat-v">${{r.toi}} min (L5 ${{r.toi_l5}})</span></div><div class="stat"><span class="stat-l">PP share</span><span class="stat-v">${{Math.round(r.pp_share*100)}}%</span></div></div>
  <div class="block"><h3>Form, last 10</h3><div class="stat"><span class="stat-l">2+ shots</span><span class="stat-v">${{Math.round(r.hit2_l10*100)}}%</span></div><div class="stat"><span class="stat-l">3+ shots</span><span class="stat-v">${{Math.round(r.hit3_l10*100)}}%</span></div><div class="stat"><span class="stat-l">Scored</span><span class="stat-v">${{Math.round(r.goal_l10*100)}}%</span></div><div class="stat"><span class="stat-l">Goals, last 5</span><span class="stat-v">${{r.goals_l5}}</span></div><div class="stat"><span class="stat-l">Shooting %</span><span class="stat-v">${{(r.sh_pct*100).toFixed(1)}}</span></div></div>
  <div class="block"><h3>Matchup</h3><div class="stat"><span class="stat-l">${{r.opp}} shots allowed/g</span><span class="stat-v"><span class="match ${{g==='A'?'fav':g==='C'?'unfav':''}}">${{g}}</span> ${{r.opp_sa}}</span></div><div class="stat"><span class="stat-l">${{r.team}} shots for/g</span><span class="stat-v">${{r.team_sf}}</span></div><div class="stat"><span class="stat-l">Projected goalie</span><span class="stat-v">${{r.opp_goalie}} ${{r.opp_gsv}}</span></div><div class="stat"><span class="stat-l">Lineup</span><span class="stat-v">${{r.status||'played last game'}}</span></div></div>
  <div class="block"><h3>All markets</h3>${{['sog2','sog3','sog4','goal'].map(m=>{{const p=r[MK[m]];const o=manual[r.pid+m]||r['book_'+m];const ip=o?implied(o):null;return `<div class="stat"><span class="stat-l">${{ {{sog2:'2+ shots',sog3:'3+ shots',sog4:'4+ shots',goal:'Anytime goal'}}[m] }}</span><span class="stat-v">${{Math.round(p*100)}}% <span class="muted">${{fair(p)}}</span>${{ip!=null?` <span class="edge ${{p-ip>=0?'pos':'neg'}}">${{((p-ip)*100>0?'+':'')+((p-ip)*100).toFixed(1)}}</span>`:''}}</span></div>`}}).join('')}}</div></div></td></tr>`}}
-function card(r){{const [t,why]=verdict(r);const g=grade(r.opp_sa);const e=r._e;return `<div class="card"><div class="card-head"><div><div class="player">${{r.name}}<small>${{r.team}} ${{r.pos}} · ${{r.game}} ${{r.et}}</small></div><div class="muted" style="margin-top:3px">${{statusTag(r)}} <span class="tier ${{t}}">${{t}}</span> ${{why}}</div></div><div class="card-num"><span class="p ${{tierCls(r._p)}}">${{Math.round(r._p*100)}}%</span><div class="muted">${{fair(r._p)}}</div></div></div><div class="card-row"><span>${{r.sog_pg}} SOG/g</span><span>L5 ${{r.sog_l5}} ${{trend(r)}}</span><span>${{r.toi}} min</span><span class="match ${{g==='A'?'fav':g==='C'?'unfav':''}}">${{g}} ${{r.opp_sa}}</span><span style="margin-left:auto"><input class="odds" value="${{am(r._o)}}" data-k="${{r.pid+market}}" placeholder="price"> <b class="edge ${{e==null?'':e>=0?'pos':'neg'}}">${{e==null?'':(e>0?'+':'')+e.toFixed(1)}}</b></span></div></div>`}}
+function card(r){{const [t,why]=verdict(r);const g=grade(r.opp_sa);const e=r._e;return `<div class="card"><div class="card-head"><div><div class="player">${{r.name}}<small>${{r.team}} ${{r.pos}} · ${{r.game}} ${{r.et}}</small></div><div class="muted" style="margin-top:3px">${{statusTag(r)}} <span class="tier ${{t}}">${{t}}</span> ${{why}}</div></div><div class="card-num"><span class="p ${{tierCls(r._p)}}">${{Math.round(r._p*100)}}%</span><div class="muted">${{fair(r._p)}}</div></div></div><div class="card-row"><span>${{r.sog_pg}} SOG/g</span><span>L5 ${{r.sog_l5}} ${{trend(r)}}</span><span>${{r.toi}} min</span><span class="match ${{g==='A'?'fav':g==='C'?'unfav':''}}">${{g}} ${{r.opp_sa}}</span><span style="margin-left:auto"><input class="odds" inputmode="numeric" aria-label="Book price for ${{r.name}}" value="${{am(r._o)}}" data-k="${{r.pid+market}}" placeholder="price"> <b class="edge ${{e==null?'':e>=0?'pos':'neg'}}">${{e==null?'':(e>0?'+':'')+e.toFixed(1)}}</b></span></div></div>`}}
 function render(){{prep();const el=document.getElementById('board');const rs=filt().sort(sorter);
  if(view==='games'){{const gs=Object.keys(G).filter(g=>!game||g===game).sort((a,b)=>(G[a].start||'').localeCompare(G[b].start||''));
   el.innerHTML=gs.map(g=>{{const [away,home]=g.split('@');const side=t=>{{const x=rs.filter(r=>r.team===t).slice(0,9);const o=t===home?away:home;const sa=x[0]?x[0].opp_sa:'';const gg=sa?grade(sa):'';return `<div class="team-card"><h2>${{t}}<span class="muted" style="font-size:12px;font-weight:400">vs ${{o}} · allows <span class="match ${{gg==='A'?'fav':gg==='C'?'unfav':''}}">${{gg}} ${{sa}}</span>/g</span></h2><table>${{head()}}<tbody>${{x.map(row).join('')}}</tbody></table></div>`}};
    return `<div class="gh"><h2>${{away}} @ ${{home}}</h2><span class="muted">${{G[g].et}} ET</span></div><div class="two">${{side(away)}}${{side(home)}}</div>`}}).join('');
  }}else{{el.innerHTML=`<div class="tablewrap"><table>${{head()}}<tbody>${{rs.map(row).join('')}}</tbody></table></div><div class="cards">${{rs.slice(0,60).map(card).join('')}}</div>`}}
  el.querySelectorAll('tr.row').forEach(tr=>tr.addEventListener('click',ev=>{{if(ev.target.tagName==='INPUT')return;const p=+tr.dataset.pid;open=open===p?null:p;render()}}));
+ el.querySelectorAll('tr.row').forEach(tr=>tr.addEventListener('keydown',ev=>{{if(ev.target!==tr||(ev.key!=='Enter'&&ev.key!==' '))return;ev.preventDefault();const p=+tr.dataset.pid;open=open===p?null:p;render();const again=el.querySelector('tr.row[data-pid="'+p+'"]');if(again)again.focus()}}));
  el.querySelectorAll('input.odds').forEach(x=>x.addEventListener('change',ev=>{{manual[ev.target.dataset.k]=ev.target.value;localStorage.setItem('odds_{d}',JSON.stringify(manual));render()}}));
 }}
 document.querySelectorAll('#mseg button').forEach(b=>b.onclick=()=>{{document.querySelectorAll('#mseg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');market=b.dataset.m;render()}});
