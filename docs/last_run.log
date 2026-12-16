@@ -1,4 +1,4 @@
-== grade Wed Dec 16 10:13:45 UTC 2026 ==
+== grade Wed Dec 16 22:36:56 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Wed Dec 16 10:13:45 UTC 2026 ==
+== board Wed Dec 16 22:36:56 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. Gauthier             ANA  VAN  F     3.9  19.3  0.395   +153        0.632       
 2  M. Celebrini            SJS  VGK  F     3.6  21.8  0.355   +182        0.568       
@@ -42,3 +42,7 @@ TOTAL    13/84  P&L -34.48u
 25 W. Cuylle               NYR  PHI  F    2.25  17.8  0.254   +294        0.327       
 
 170 players, 4 games -> docs/index.html
+== parlays Wed Dec 16 22:37:10 UTC 2026 ==
+
+logged 0 tickets to parlays.csv
+page re-rendered with parlays
