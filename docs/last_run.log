@@ -1,4 +1,4 @@
-== grade Thu Dec 17 03:20:17 UTC 2026 ==
+== grade Thu Dec 17 19:42:34 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,36 +13,32 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Thu Dec 17 03:20:17 UTC 2026 ==
+== board Thu Dec 17 19:42:34 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  C. Gauthier             ANA  VAN  F     3.9  19.3  0.395   +153        0.632       
-2  M. Celebrini            SJS  VGK  F     3.6  21.8  0.355   +182        0.568       
-3  N. MacKinnon            COL  NYI  F    3.26  20.3  0.353   +183        0.557       
-4  J. Eichel               VGK  SJS  F    3.05  21.9  0.346   +189        0.516       
-5  B. Sennecke             ANA  VAN  F    2.45  19.8  0.325   +208         0.39       
-6  A. Lehkonen             COL  NYI  F    2.65  19.0  0.317   +215        0.448       
-7  B. Horvat               NYI  COL  F    2.85  20.6  0.308   +225        0.439       
-8  M. Marner               VGK  SJS  F     2.2  21.7  0.308   +225        0.357       
-9  B. Nelson               COL  NYI  F     2.4  18.7  0.306   +227          0.4       
-10 M. Necas                COL  NYI  F    2.45  19.4  0.303   +230         0.41       
-11 M. Granlund             ANA  VAN  F     2.0  21.1  0.297   +237        0.303       
-12 W. Karlsson             VGK  SJS  F    2.35  18.3  0.297   +237        0.387       
-13 L. Carlsson             ANA  VAN  F    2.15  19.4  0.294   +240        0.333       
-14 V. Olofsson             VGK  SJS  F    2.32  16.0  0.289   +246         0.38       
-15 N. Kadri                COL  NYI  F     2.6  17.6  0.288   +247        0.438       
-16 M. Zibanejad            NYR  PHI  F     2.0  20.0  0.273   +266         0.28       
-17 I. Stenberg             SJS  VGK  F    2.05  17.9  0.271   +269        0.299       
-18 M. Stone                VGK  SJS  F    1.65  19.4  0.268   +273        0.245       
-19 J. Miller               NYR  PHI  F     2.3  20.3  0.267   +275        0.336       
-20 T. Konecny              PHI  NYR  F     2.4  17.5  0.266   +276        0.387       
-21 W. Smith                SJS  VGK  F     2.2  17.9  0.264   +279        0.327       
-22 P. Dorofeyev            NYR  PHI  F    2.84  16.8  0.261   +283        0.432       
-23 T. Hertl                VGK  SJS  F    2.45  15.6  0.258   +288        0.406       
-24 B. Boeser               VAN  ANA  F    2.05  20.7  0.255   +292        0.285       
-25 W. Cuylle               NYR  PHI  F    2.25  17.8  0.254   +294        0.327       
+1  B. Hagel                TBL  CGY  F    3.75  20.2   0.39   +156        0.628       
+2  L. Draisaitl            EDM  DAL  F     3.5  23.0  0.381   +162        0.538       
+3  J. Hughes               NJD  TOR  F    3.55  20.9  0.368   +172        0.595       
+4  A. Laferriere           LAK  PIT  F     4.0  20.1  0.363   +175        0.632       
+5  C. McDavid              EDM  DAL  F     2.8  24.0  0.358   +179        0.423       
+6  N. Kucherov             TBL  CGY  F     3.3  20.2  0.349   +187        0.558       
+7  T. Meier                NJD  TOR  F    3.35  17.7  0.345   +190        0.563       
+8  J. Robertson            DAL  EDM  F    3.45  19.5  0.338   +196        0.547       
+9  D. Pastrnak             BOS  STL  F     3.1  19.6  0.332   +201        0.536       
+10 A. Panarin              LAK  PIT  F     2.9  20.6  0.326   +207         0.46       
+11 A. Matthews             TOR  NJD  F     3.3  20.8  0.323   +210        0.527       
+12 J. Guentzel             TBL  CGY  F    2.35  21.4  0.321   +212        0.386       
+13 W. Johnston             DAL  EDM  F    3.15  19.0  0.319   +213        0.498       
+14 J. Snuggerud            STL  BOS  F     2.3  18.3  0.318   +214        0.366       
+15 C. Coyle                CBJ  SEA  F     2.3  20.5  0.318   +214        0.371       
+16 S. Aho                  CAR  UTA  F    2.65  19.5  0.316   +216        0.412       
+17 A. DeBrincat            DET  WSH  F     3.6  19.3  0.312   +221        0.548       
+18 Q. Byfield              LAK  PIT  F    2.45  20.2  0.309   +224        0.379       
+19 N. Hischier             NJD  TOR  F     2.1  18.7  0.306   +227        0.334       
+20 M. Rantanen             DAL  EDM  F    2.25  19.9  0.305   +228        0.338       
+21 M. Beniers              SEA  CBJ  F    2.35  19.2  0.303   +230         0.38       
+22 J. Farabee              CGY  TBL  F     3.2  19.1  0.301   +232        0.479       
+23 C. Brown                NJD  TOR  F     2.1  17.7    0.3   +233        0.334       
+24 A. Fantilli             CBJ  SEA  F     2.5  18.9  0.299   +234        0.409       
+25 A. Kempe                LAK  PIT  F     2.7  19.0  0.294   +240        0.424       
 
-170 players, 4 games -> docs/index.html
-== parlays Thu Dec 17 03:20:31 UTC 2026 ==
-
-logged 0 tickets to parlays.csv
-page re-rendered with parlays
+337 players, 8 games -> docs/index.html
