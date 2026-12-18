@@ -1,4 +1,4 @@
-== grade Thu Dec 17 19:42:34 UTC 2026 ==
+== grade Fri Dec 18 00:59:52 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Thu Dec 17 19:42:34 UTC 2026 ==
+== board Fri Dec 18 00:59:52 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  B. Hagel                TBL  CGY  F    3.75  20.2   0.39   +156        0.628       
 2  L. Draisaitl            EDM  DAL  F     3.5  23.0  0.381   +162        0.538       
@@ -42,3 +42,7 @@ TOTAL    13/84  P&L -34.48u
 25 A. Kempe                LAK  PIT  F     2.7  19.0  0.294   +240        0.424       
 
 337 players, 8 games -> docs/index.html
+== parlays Fri Dec 18 01:00:20 UTC 2026 ==
+
+logged 0 tickets to parlays.csv
+page re-rendered with parlays
