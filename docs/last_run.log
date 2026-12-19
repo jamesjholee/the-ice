@@ -1,4 +1,4 @@
-== grade Sat Dec 19 00:53:58 UTC 2026 ==
+== grade Sat Dec 19 02:20:09 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Sat Dec 19 00:53:58 UTC 2026 ==
+== board Sat Dec 19 02:20:09 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. Gauthier             ANA  MIN  F    4.15  19.6  0.378   +165        0.633       
 2  J. Eichel               VGK  NYI  F     3.2  22.2  0.355   +182        0.554       
@@ -42,7 +42,7 @@ TOTAL    13/84  P&L -34.48u
 25 M. Beniers              SEA  PIT  F     2.5  19.0  0.293   +241        0.397       
 
 338 players, 8 games -> docs/index.html
-== parlays Sat Dec 19 00:54:25 UTC 2026 ==
+== parlays Sat Dec 19 02:20:36 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
