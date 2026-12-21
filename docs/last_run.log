@@ -1,4 +1,4 @@
-== grade Mon Dec 21 00:44:23 UTC 2026 ==
+== grade Mon Dec 21 02:20:10 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Mon Dec 21 00:44:23 UTC 2026 ==
+== board Mon Dec 21 02:20:10 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  K. Connor               WPG  DAL  F    3.95  22.3  0.382   +162        0.609       
 2  L. Draisaitl            EDM  ANA  F     3.4  22.8  0.379   +164        0.516       
@@ -42,7 +42,7 @@ TOTAL    13/84  P&L -34.48u
 25 M. Rantanen             DAL  WPG  F     2.3  19.2  0.309   +224         0.37       
 
 384 players, 9 games -> docs/index.html
-== parlays Mon Dec 21 00:44:53 UTC 2026 ==
+== parlays Mon Dec 21 02:20:41 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
