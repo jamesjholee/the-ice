@@ -1,4 +1,4 @@
-== grade Mon Dec 21 22:34:44 UTC 2026 ==
+== grade Tue Dec 22 02:52:42 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Mon Dec 21 22:34:44 UTC 2026 ==
+== board Tue Dec 22 02:52:42 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  L. Cooley               UTA  VAN  F     2.4  19.2   0.33   +203        0.381       
 2  J. Eichel               VGK  CAR  F     3.4  22.2  0.323   +210        0.508       
@@ -42,7 +42,7 @@ TOTAL    13/84  P&L -34.48u
 25 T. Foerster             PHI  CBJ  F     2.0  16.8  0.248   +303        0.313       
 
 210 players, 5 games -> docs/index.html
-== parlays Mon Dec 21 22:35:02 UTC 2026 ==
+== parlays Tue Dec 22 02:53:01 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
