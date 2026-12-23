@@ -1,49 +1,22 @@
-== grade Wed Dec 23 03:24:42 UTC 2026 ==
+== grade Wed Dec 23 20:38:17 UTC 2026 ==
 nothing to grade
-  parlays 2026-12-22: slate not final yet (6/11 games) — left ungraded
+graded 2 parlay tickets
 
 === Parlays ===
-core     4/18  P&L -4.90u
+core     4/19  P&L -5.90u
 core2    2/13  P&L -3.58u
 goals4   0/15  P&L -15.00u
 goals6   0/1  P&L -1.00u
 ladder4  1/17  P&L -6.31u
 mix      0/1  P&L -1.00u
-shots6   3/10  P&L +0.32u
+shots6   4/11  P&L +3.73u
 stack    3/9  P&L -3.01u
-TOTAL    13/84  P&L -34.48u
+TOTAL    14/86  P&L -32.07u
 
 === Record ===
-== board Wed Dec 23 03:24:42 UTC 2026 ==
-#  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  B. Hagel                TBL  STL  F    3.75  20.2  0.392   +155        0.643       
-2  K. Connor               WPG  NSH  F    3.85  22.1  0.385   +160        0.623       
-3  C. Gauthier             ANA  VGK  F    4.05  19.7  0.364   +175        0.632       
-4  J. Robertson            DAL  CGY  F    3.65  19.7  0.358   +179        0.619       
-5  M. Celebrini            SJS  SEA  F     3.3  21.3  0.355   +182        0.567       
-6  W. Johnston             DAL  CGY  F     3.2  19.1  0.354   +182        0.546       
-7  N. Kucherov             TBL  STL  F     3.2  20.6  0.352   +184        0.555       
-8  A. Laferriere           LAK  MIN  F     3.7  19.9  0.348   +187        0.566       
-9  J. Eichel               VGK  ANA  F    3.45  22.3  0.338   +196        0.518       
-10 M. Boldy                MIN  LAK  F     2.9  21.3  0.336   +198        0.468       
-11 J. Hughes               NJD  NYR  F     3.0  20.6  0.332   +201        0.497       
-12 T. Meier                NJD  NYR  F    2.85  17.8   0.33   +203        0.471       
-13 T. Thompson             BUF  PIT  F     2.6  20.9   0.33   +203         0.42       
-14 F. Forsberg             NSH  WPG  F    3.15  19.9  0.329   +204        0.533       
-15 Z. Benson               BUF  PIT  F     2.6  21.2  0.328   +205         0.42       
-16 J. Guentzel             TBL  STL  F     2.4  21.5  0.327   +206        0.408       
-17 J. Quinn                BUF  PIT  F    3.25  19.0  0.324   +209        0.534       
-18 B. Horvat               NYI  BOS  F     2.6  20.7  0.323   +210        0.427       
-19 A. DeBrincat            DET  TOR  F    3.45  18.7  0.323   +210        0.577       
-20 D. Pastrnak             BOS  NYI  F    3.25  19.5  0.322   +211        0.552       
-21 M. Beniers              SEA  SJS  F     2.6  19.2  0.321   +212        0.436       
-22 D. Larkin               MTL  CBJ  F    3.05  19.0  0.316   +216        0.503       
-23 K. Kaprizov             MIN  LAK  F     2.1  21.4  0.315   +217         0.32       
-24 B. Sennecke             ANA  VGK  F     2.9  20.1  0.315   +217        0.453       
-25 M. Rantanen             DAL  CGY  F     2.3  19.2  0.311   +222        0.381       
-
-466 players, 11 games -> docs/index.html
-== parlays Wed Dec 23 03:25:21 UTC 2026 ==
+== board Wed Dec 23 20:38:19 UTC 2026 ==
+no regular-season games on 2026-12-23
+== parlays Wed Dec 23 20:38:19 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
