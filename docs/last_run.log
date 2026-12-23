@@ -1,6 +1,6 @@
-== grade Wed Dec 23 01:45:49 UTC 2026 ==
+== grade Wed Dec 23 03:24:42 UTC 2026 ==
 nothing to grade
-  parlays 2026-12-22: slate not final yet (0/11 games) — left ungraded
+  parlays 2026-12-22: slate not final yet (6/11 games) — left ungraded
 
 === Parlays ===
 core     4/18  P&L -4.90u
@@ -14,7 +14,7 @@ stack    3/9  P&L -3.01u
 TOTAL    13/84  P&L -34.48u
 
 === Record ===
-== board Wed Dec 23 01:45:49 UTC 2026 ==
+== board Wed Dec 23 03:24:42 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  B. Hagel                TBL  STL  F    3.75  20.2  0.392   +155        0.643       
 2  K. Connor               WPG  NSH  F    3.85  22.1  0.385   +160        0.623       
@@ -43,7 +43,7 @@ TOTAL    13/84  P&L -34.48u
 25 M. Rantanen             DAL  CGY  F     2.3  19.2  0.311   +222        0.381       
 
 466 players, 11 games -> docs/index.html
-== parlays Wed Dec 23 01:46:27 UTC 2026 ==
+== parlays Wed Dec 23 03:25:21 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
