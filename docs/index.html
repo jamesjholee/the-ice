@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>the-ice · NHL props · 2026-12-24</title>
+<title>the-ice · NHL props · 2026-12-25</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#070A0F;--surface:#0D131C;--raise:#131C28;--raise-2:#1A2431;--line:#1E2836;--line-strong:#2B3949;
@@ -80,7 +80,7 @@ tr.dim td{opacity:.4}
 @media(max-width:860px){.two{grid-template-columns:1fr}.tablewrap{display:none}.cards{display:flex}.top .right{display:none}}
 :focus-visible{outline:2px solid var(--bulb);outline-offset:2px} ::selection{background:var(--bulb);color:var(--on-bulb)} input{caret-color:var(--bulb)}
 </style></head><body>
-<div class="top"><a class="wordmark" href="./"><i></i>the-ice</a><span class="date">Thu Dec 24</span><span class="right">lineups not posted · 0 flagged · built Dec 24, 10:13 PM ET</span></div>
+<div class="top"><a class="wordmark" href="./"><i></i>the-ice</a><span class="date">Fri Dec 25</span><span class="right">lineups not posted · 0 flagged · built Dec 25, 3:31 PM ET</span></div>
 <div class="wrap">
 <div class='panel'><div class='head'><h2>Record</h2></div><div class='body'><p class='dim' style='margin:10px 0 0'>No graded picks yet. Picks are logged automatically on the evening run when the model beats the best book price, and graded the next morning. Every pick stays — wins, losses and voids.</p></div></div>
 <div class='panel'><div class='head'><h2>Model picks</h2></div><div class='body'><p class='dim' style='margin:10px 0 0'>Book prices come on the afternoon run; model picks appear here once they do.</p></div></div>
@@ -99,7 +99,7 @@ tr.dim td{opacity:.4}
 </div>
 <script>
 const rows=[];const G={};const MK={goal:'p_goal',sog2:'p_sog2',sog3:'p_sog3',sog4:'p_sog4'};const FORM={goal:'goal_l10',sog2:'hit2_l10',sog3:'hit3_l10',sog4:null};const BAR={goal:6,sog2:5,sog3:4,sog4:4};
-let market='sog3',view='edge',game='',q='',open=null;const manual=JSON.parse(localStorage.getItem('odds_2026-12-24')||'{}');
+let market='sog3',view='edge',game='',q='',open=null;const manual=JSON.parse(localStorage.getItem('odds_2026-12-25')||'{}');
 const implied=o=>{o=parseInt(String(o).replace('+',''));if(isNaN(o))return null;return o>0?100/(o+100):(-o)/(-o+100)};
 const fair=p=>p<0.5?'+'+Math.round(100*(1-p)/p):'-'+Math.round(100*p/(1-p));
 const am=o=>(o===''||o==null)?'':(o>0?'+'+o:String(o));
@@ -127,7 +127,7 @@ function render(){prep();const el=document.getElementById('board');const rs=filt
    return `<div class="gh"><h2>${away} @ ${home}</h2><span class="muted">${G[g].et} ET</span></div><div class="two">${side(away)}${side(home)}</div>`}).join('');
  }else{el.innerHTML=`<div class="tablewrap"><table>${head()}<tbody>${rs.map(row).join('')}</tbody></table></div><div class="cards">${rs.slice(0,60).map(card).join('')}</div>`}
  el.querySelectorAll('tr.row').forEach(tr=>tr.addEventListener('click',ev=>{if(ev.target.tagName==='INPUT')return;const p=+tr.dataset.pid;open=open===p?null:p;render()}));
- el.querySelectorAll('input.odds').forEach(x=>x.addEventListener('change',ev=>{manual[ev.target.dataset.k]=ev.target.value;localStorage.setItem('odds_2026-12-24',JSON.stringify(manual));render()}));
+ el.querySelectorAll('input.odds').forEach(x=>x.addEventListener('change',ev=>{manual[ev.target.dataset.k]=ev.target.value;localStorage.setItem('odds_2026-12-25',JSON.stringify(manual));render()}));
 }
 document.querySelectorAll('#mseg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#mseg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');market=b.dataset.m;render()});
 document.querySelectorAll('#vseg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#vseg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');view=b.dataset.v;render()});
