@@ -1,4 +1,4 @@
-== grade Sat Dec 26 03:08:11 UTC 2026 ==
+== grade Sat Dec 26 19:24:19 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,9 +13,32 @@ stack    3/9  P&L -3.01u
 TOTAL    14/86  P&L -32.07u
 
 === Record ===
-== board Sat Dec 26 03:08:11 UTC 2026 ==
-no regular-season games on 2026-12-25
-== parlays Sat Dec 26 03:08:12 UTC 2026 ==
+== board Sat Dec 26 19:24:19 UTC 2026 ==
+#  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
+1  B. Hagel                TBL  FLA  F    3.75  20.2  0.378   +165        0.603       
+2  K. Connor               WPG  MIN  F     3.7  22.1  0.361   +177         0.56       
+3  J. Eichel               VGK  SJS  F     3.3  22.2  0.357   +180        0.558       
+4  A. Laferriere           LAK  UTA  F     3.5  19.9   0.35   +186        0.551       
+5  M. Boldy                MIN  WPG  F    2.95  21.2   0.35   +186        0.503       
+6  N. Kucherov             TBL  FLA  F    3.25  20.8  0.342   +192        0.525       
+7  J. Hughes               NJD  BUF  F    3.15  20.8  0.336   +198        0.515       
+8  M. Marner               VGK  SJS  F    2.65  21.6  0.335   +199        0.443       
+9  M. Celebrini            SJS  VGK  F     3.1  21.2  0.333   +200        0.489       
+10 D. Larkin               MTL  TOR  F    3.15  18.9   0.33   +203        0.529       
+11 B. Horvat               NYI  BOS  F     2.6  20.7  0.325   +208         0.43       
+12 T. Thompson             BUF  NJD  F    2.75  20.9  0.325   +208        0.433       
+13 A. Matthews             TOR  MTL  F    3.25  20.7  0.325   +208        0.516       
+14 J. Eriksson Ek          MIN  WPG  F     3.0  19.0  0.324   +209        0.511       
+15 K. Kaprizov             MIN  WPG  F    2.05  21.4  0.322   +211         0.33       
+16 J. Guentzel             TBL  FLA  F     2.5  21.6  0.322   +211        0.394       
+17 Z. Benson               BUF  NJD  F     2.5  21.3  0.322   +211        0.388       
+18 S. Aho                  CAR  PIT  F    2.75  19.4  0.322   +211        0.445       
+19 D. Pastrnak             BOS  NYI  F    3.15  19.8  0.315   +217        0.525       
+20 A. DeBrincat            DET  NSH  F     3.3  18.5  0.315   +217        0.545       
+21 J. Quinn                BUF  NJD  F    3.15  19.1  0.312   +221        0.502       
+22 T. Meier                NJD  BUF  F     2.7  17.9  0.311   +222        0.436       
+23 F. Forsberg             NSH  DET  F     3.2  20.0  0.306   +227        0.489       
+24 A. Kempe                LAK  UTA  F     3.0  18.8  0.306   +227         0.47       
+25 J. Blake                CAR  PIT  F     2.5  18.0  0.306   +227        0.399       
 
-logged 0 tickets to parlays.csv
-page re-rendered with parlays
+467 players, 11 games -> docs/index.html
