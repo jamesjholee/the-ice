@@ -1,4 +1,4 @@
-== grade Sun Dec 27 01:01:59 UTC 2026 ==
+== grade Sun Dec 27 02:40:32 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    14/86  P&L -32.07u
 
 === Record ===
-== board Sun Dec 27 01:01:59 UTC 2026 ==
+== board Sun Dec 27 02:40:32 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  B. Hagel                TBL  FLA  F    3.75  20.2  0.378   +165        0.603       
 2  K. Connor               WPG  MIN  F     3.7  22.1  0.361   +177         0.56       
@@ -42,7 +42,7 @@ TOTAL    14/86  P&L -32.07u
 25 J. Blake                CAR  PIT  F     2.5  18.0  0.306   +227        0.399       
 
 467 players, 11 games -> docs/index.html
-== parlays Sun Dec 27 01:02:39 UTC 2026 ==
+== parlays Sun Dec 27 02:41:08 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
