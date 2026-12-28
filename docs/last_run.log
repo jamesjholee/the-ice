@@ -1,4 +1,4 @@
-== grade Mon Dec 28 01:42:44 UTC 2026 ==
+== grade Mon Dec 28 02:56:45 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    14/86  P&L -32.07u
 
 === Record ===
-== board Mon Dec 28 01:42:44 UTC 2026 ==
+== board Mon Dec 28 02:56:45 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  L. Draisaitl            EDM  CBJ  F     3.3  22.8  0.388   +158        0.543       
 2  C. McDavid              EDM  CBJ  F    2.75  24.0  0.386   +159        0.448       
@@ -42,7 +42,7 @@ TOTAL    14/86  P&L -32.07u
 25 C. Coyle                CBJ  EDM  F    2.25  20.6  0.288   +247         0.34       
 
 299 players, 7 games -> docs/index.html
-== parlays Mon Dec 28 01:43:11 UTC 2026 ==
+== parlays Mon Dec 28 02:57:10 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
