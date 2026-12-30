@@ -1,6 +1,6 @@
-== grade Wed Dec 30 03:34:51 UTC 2026 ==
+== grade Wed Dec 30 21:17:41 UTC 2026 ==
 nothing to grade
-  parlays 2026-12-29: slate not final yet (6/11 games) — left ungraded
+graded 1 parlay tickets
 
 === Parlays ===
 core     4/19  P&L -5.90u
@@ -9,41 +9,41 @@ goals4   0/15  P&L -15.00u
 goals6   0/1  P&L -1.00u
 ladder4  1/17  P&L -6.31u
 mix      0/1  P&L -1.00u
-shots6   4/11  P&L +3.73u
+shots6   4/12  P&L +2.73u
 stack    3/9  P&L -3.01u
-TOTAL    14/86  P&L -32.07u
+TOTAL    14/87  P&L -33.07u
 
 === Record ===
-== board Wed Dec 30 03:34:51 UTC 2026 ==
+== board Wed Dec 30 21:17:43 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  C. Gauthier             ANA  TOR  F    3.95  19.9  0.385   +160        0.653       
-2  N. MacKinnon            COL  STL  F     3.4  20.6  0.368   +172        0.585       
-3  M. Celebrini            SJS  CGY  F    3.25  20.9  0.354   +182        0.555       
-4  J. Eichel               VGK  CHI  F    3.25  22.3  0.348   +187        0.541       
-5  W. Johnston             DAL  OTT  F     3.3  19.3  0.342   +192        0.515       
-6  B. Hagel                TBL  NSH  F    3.35  19.6   0.34   +194        0.554       
-7  N. Kucherov             TBL  NSH  F     3.0  21.0  0.336   +198        0.496       
-8  M. Marner               VGK  CHI  F     2.6  21.9  0.328   +205        0.426       
-9  A. DeBrincat            DET  NYR  F    3.55  18.4  0.327   +206        0.591       
-10 J. Hughes               NJD  UTA  F     3.2  20.6  0.327   +206        0.507       
-11 A. Matthews             TOR  ANA  F    3.25  20.9  0.325   +208        0.495       
-12 J. Robertson            DAL  OTT  F     3.6  19.0  0.324   +209        0.562       
-13 B. Sennecke             ANA  TOR  F     2.9  20.2  0.324   +209        0.485       
-14 S. Aho                  CAR  PIT  F    2.85  19.2  0.323   +210        0.465       
-15 B. Nelson               COL  STL  F    2.55  20.0  0.322   +211        0.434       
-16 A. Lehkonen             COL  STL  F    2.75  19.6  0.321   +212        0.472       
-17 F. Forsberg             NSH  TBL  F    3.25  20.3   0.32   +212         0.51       
-18 D. Larkin               MTL  CBJ  F     3.1  18.7  0.318   +214        0.514       
-19 C. Bedard               CHI  VGK  F    2.87  20.1  0.315   +217        0.452       
-20 W. Karlsson             VGK  CHI  F     2.5  18.3  0.308   +225        0.407       
-21 J. Guentzel             TBL  NSH  F     2.4  20.8  0.307   +226        0.386       
-22 A. Svechnikov           CAR  PIT  F    3.05  16.8  0.304   +229          0.5       
-23 M. Necas                COL  STL  F    2.45  19.9  0.303   +230        0.415       
-24 M. Beniers              SEA  PHI  F    2.65  19.4  0.302   +231        0.409       
-25 J. Blake                CAR  PIT  F    2.55  18.2  0.302   +231         0.41       
+1  C. McDavid              EDM  BOS  F    2.85  24.1  0.409   +144         0.47       
+2  L. Draisaitl            EDM  BOS  F     3.3  23.1  0.399   +151        0.548       
+3  A. Laferriere           LAK  TOR  F     3.6  20.0  0.366   +173        0.605       
+4  T. Thompson             BUF  FLA  F     3.4  20.8  0.349   +187        0.536       
+5  A. Kempe                LAK  TOR  F     3.1  18.9  0.336   +198        0.523       
+6  A. Matthews             TOR  LAK  F    3.25  20.7  0.328   +205        0.532       
+7  Z. Benson               BUF  FLA  F     2.4  21.2  0.321   +212        0.364       
+8  S. Reinhart             FLA  BUF  F     2.5  20.6   0.32   +212        0.401       
+9  M. Beniers              SEA  VAN  F    2.65  19.5  0.316   +216        0.431       
+10 A. Tuch                 WSH  NYI  F     2.5  19.5  0.308   +225        0.409       
+11 V. Podkolzin            EDM  BOS  F    2.05  19.3  0.308   +225        0.319       
+12 B. Tkachuk              FLA  BUF  F     3.2  16.6  0.304   +229        0.525       
+13 D. Pastrnak             BOS  EDM  F     3.1  19.5  0.302   +231        0.496       
+14 J. Quinn                BUF  FLA  F     2.9  18.9  0.301   +232        0.453       
+15 A. Panarin              LAK  TOR  F    2.45  19.5  0.301   +232        0.405       
+16 Q. Byfield              LAK  TOR  F    2.15  20.5  0.296   +238        0.346       
+17 B. Horvat               NYI  WSH  F     2.6  20.7  0.293   +241         0.38       
+18 A. Barkov               FLA  BUF  F    2.13  20.0  0.289   +246        0.331       
+19 R. Leonard              WSH  NYI  F    2.95  15.1  0.278   +260        0.491       
+20 J. Eberle               SEA  VAN  F     2.0  16.8  0.276   +262        0.306       
+21 M. Tkachuk              FLA  BUF  F    2.75  17.2  0.275   +264        0.447       
+22 J. McCann               SEA  VAN  F    2.57  16.4  0.274   +265        0.416       
+23 B. Boeser               VAN  SEA  F    1.95  20.3  0.273   +266         0.31       
+24 C. Verhaeghe            FLA  BUF  F    2.45  17.6  0.267   +275        0.392       
+25 J. DeBrusk              VAN  SEA  F     2.3  17.3  0.267   +275         0.38       
 
-472 players, 11 games -> docs/index.html
-== parlays Wed Dec 30 03:35:29 UTC 2026 ==
+216 players, 5 games -> docs/index.html
+== parlays Wed Dec 30 21:18:00 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
