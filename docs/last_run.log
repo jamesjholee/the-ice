@@ -1,6 +1,6 @@
-== grade Wed Dec 30 02:15:38 UTC 2026 ==
+== grade Wed Dec 30 03:34:51 UTC 2026 ==
 nothing to grade
-  parlays 2026-12-29: slate not final yet (0/11 games) — left ungraded
+  parlays 2026-12-29: slate not final yet (6/11 games) — left ungraded
 
 === Parlays ===
 core     4/19  P&L -5.90u
@@ -14,7 +14,7 @@ stack    3/9  P&L -3.01u
 TOTAL    14/86  P&L -32.07u
 
 === Record ===
-== board Wed Dec 30 02:15:38 UTC 2026 ==
+== board Wed Dec 30 03:34:51 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. Gauthier             ANA  TOR  F    3.95  19.9  0.385   +160        0.653       
 2  N. MacKinnon            COL  STL  F     3.4  20.6  0.368   +172        0.585       
@@ -43,7 +43,7 @@ TOTAL    14/86  P&L -32.07u
 25 J. Blake                CAR  PIT  F    2.55  18.2  0.302   +231         0.41       
 
 472 players, 11 games -> docs/index.html
-== parlays Wed Dec 30 02:16:17 UTC 2026 ==
+== parlays Wed Dec 30 03:35:29 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
