@@ -1,4 +1,4 @@
-== grade Thu Dec 31 03:44:52 UTC 2026 ==
+== grade Thu Dec 31 21:21:14 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,36 +13,41 @@ stack    3/9  P&L -3.01u
 TOTAL    14/87  P&L -33.07u
 
 === Record ===
-== board Thu Dec 31 03:44:52 UTC 2026 ==
+== board Thu Dec 31 21:21:14 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
-1  C. McDavid              EDM  BOS  F    2.85  24.1  0.409   +144         0.47       
-2  L. Draisaitl            EDM  BOS  F     3.3  23.1  0.399   +151        0.548       
-3  A. Laferriere           LAK  TOR  F     3.6  20.0  0.366   +173        0.605       
-4  T. Thompson             BUF  FLA  F     3.4  20.8  0.349   +187        0.536       
-5  A. Kempe                LAK  TOR  F     3.1  18.9  0.336   +198        0.523       
-6  A. Matthews             TOR  LAK  F    3.25  20.7  0.328   +205        0.532       
-7  Z. Benson               BUF  FLA  F     2.4  21.2  0.321   +212        0.364       
-8  S. Reinhart             FLA  BUF  F     2.5  20.6   0.32   +212        0.401       
-9  M. Beniers              SEA  VAN  F    2.65  19.5  0.316   +216        0.431       
-10 A. Tuch                 WSH  NYI  F     2.5  19.5  0.308   +225        0.409       
-11 V. Podkolzin            EDM  BOS  F    2.05  19.3  0.308   +225        0.319       
-12 B. Tkachuk              FLA  BUF  F     3.2  16.6  0.304   +229        0.525       
-13 D. Pastrnak             BOS  EDM  F     3.1  19.5  0.302   +231        0.496       
-14 J. Quinn                BUF  FLA  F     2.9  18.9  0.301   +232        0.453       
-15 A. Panarin              LAK  TOR  F    2.45  19.5  0.301   +232        0.405       
-16 Q. Byfield              LAK  TOR  F    2.15  20.5  0.296   +238        0.346       
-17 B. Horvat               NYI  WSH  F     2.6  20.7  0.293   +241         0.38       
-18 A. Barkov               FLA  BUF  F    2.13  20.0  0.289   +246        0.331       
-19 R. Leonard              WSH  NYI  F    2.95  15.1  0.278   +260        0.491       
-20 J. Eberle               SEA  VAN  F     2.0  16.8  0.276   +262        0.306       
-21 M. Tkachuk              FLA  BUF  F    2.75  17.2  0.275   +264        0.447       
-22 J. McCann               SEA  VAN  F    2.57  16.4  0.274   +265        0.416       
-23 B. Boeser               VAN  SEA  F    1.95  20.3  0.273   +266         0.31       
-24 C. Verhaeghe            FLA  BUF  F    2.45  17.6  0.267   +275        0.392       
-25 J. DeBrusk              VAN  SEA  F     2.3  17.3  0.267   +275         0.38       
+1  W. Johnston             DAL  NYR  F     3.5  19.6  0.384   +160        0.582       
+2  K. Connor               WPG  CGY  F    3.65  22.2  0.381   +162        0.615       
+3  N. MacKinnon            COL  UTA  F    3.55  20.5  0.359   +179        0.561       
+4  J. Robertson            DAL  NYR  F     3.6  19.0  0.346   +189        0.597       
+5  J. Eichel               VGK  STL  F    2.95  22.2  0.338   +196        0.508       
+6  B. Hagel                TBL  MTL  F    3.35  19.6  0.333   +200        0.528       
+7  M. Marner               VGK  STL  F     2.6  21.9  0.327   +206        0.444       
+8  A. Tuch                 WSH  CBJ  F    2.75  19.6  0.322   +211        0.451       
+9  T. Stützle              OTT  PIT  F     2.1  20.2  0.316   +216        0.323       
+10 B. Nelson               COL  UTA  F    2.65  20.2   0.31   +223         0.41       
+11 W. Karlsson             VGK  STL  F     2.4  18.3   0.31   +223        0.405       
+12 A. Lehkonen             COL  UTA  F    2.75  19.7  0.307   +226        0.428       
+13 M. Scheifele            WPG  CGY  F     2.0  21.9  0.306   +227        0.317       
+14 M. Rantanen             DAL  NYR  F     2.3  19.2  0.305   +228        0.369       
+15 S. Pinto                OTT  PIT  F     2.5  19.9  0.305   +228        0.399       
+16 D. Larkin               MTL  TBL  F     3.1  18.7  0.305   +228        0.492       
+17 M. Zibanejad            NYR  DAL  F     2.3  20.6  0.304   +229        0.338       
+18 A. DeBrincat            DET  CAR  F     3.7  18.3  0.303   +230        0.546       
+19 J. Guentzel             TBL  MTL  F     2.4  20.8  0.301   +232        0.364       
+20 S. Aho                  CAR  DET  F    2.85  19.3  0.299   +234        0.432       
+21 M. Coronato             CGY  WPG  F    2.85  17.5  0.299   +234        0.483       
+22 L. Cooley               UTA  COL  F    2.15  19.3  0.298   +236        0.321       
+23 J. Snuggerud            STL  VGK  F     2.6  17.9  0.294   +240        0.403       
+24 A. Svechnikov           CAR  DET  F     3.3  16.8  0.291   +244        0.506       
+25 A. Lafrenière           NYR  DAL  F     2.5  18.7  0.286   +250        0.375       
 
-216 players, 5 games -> docs/index.html
-== parlays Thu Dec 31 03:45:09 UTC 2026 ==
+341 players, 8 games -> docs/index.html
+== parlays Thu Dec 31 21:21:42 UTC 2026 ==
 
-logged 0 tickets to parlays.csv
+[core2] 1.0u fair +398 (20.080%)  (no book prices)
+   K. Connor       WPG sog3 62%         3.65 SOG/g · L5 3.6 · 22.2 min · vs CGY A (30.1)
+   W. Johnston     DAL sog3 58%         3.5 SOG/g · L5 4.4 · 19.6 min · vs NYR A (29.1)
+   N. MacKinnon    COL sog3 56%         3.55 SOG/g · L5 3.8 · 20.5 min · vs UTA C (26.2)
+
+logged 1 tickets to parlays.csv
 page re-rendered with parlays

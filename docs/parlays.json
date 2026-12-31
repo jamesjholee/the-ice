@@ -1,1 +1,1 @@
-[]
+[{"kind": "core2", "legs": [{"pid": 8478398, "name": "K. Connor", "team": "WPG", "opp": "CGY", "game": "WPG@CGY", "market": "sog3", "line": 2.5, "p": 0.615, "book": null}, {"pid": 8482740, "name": "W. Johnston", "team": "DAL", "opp": "NYR", "game": "NYR@DAL", "market": "sog3", "line": 2.5, "p": 0.582, "book": null}, {"pid": 8477492, "name": "N. MacKinnon", "team": "COL", "opp": "UTA", "game": "COL@UTA", "market": "sog3", "line": 2.5, "p": 0.561, "book": null}], "fair_p": 0.20079873, "fair_odds": "+398", "book_odds": null, "book_p": null, "stake": 1.0}]
