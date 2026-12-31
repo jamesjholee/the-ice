@@ -1,4 +1,4 @@
-== grade Thu Dec 31 01:57:42 UTC 2026 ==
+== grade Thu Dec 31 03:44:52 UTC 2026 ==
 nothing to grade
 
 === Parlays ===
@@ -13,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    14/87  P&L -33.07u
 
 === Record ===
-== board Thu Dec 31 01:57:43 UTC 2026 ==
+== board Thu Dec 31 03:44:52 UTC 2026 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. McDavid              EDM  BOS  F    2.85  24.1  0.409   +144         0.47       
 2  L. Draisaitl            EDM  BOS  F     3.3  23.1  0.399   +151        0.548       
@@ -42,7 +42,7 @@ TOTAL    14/87  P&L -33.07u
 25 J. DeBrusk              VAN  SEA  F     2.3  17.3  0.267   +275         0.38       
 
 216 players, 5 games -> docs/index.html
-== parlays Thu Dec 31 01:58:00 UTC 2026 ==
+== parlays Thu Dec 31 03:45:09 UTC 2026 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
