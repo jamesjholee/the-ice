@@ -1,5 +1,6 @@
-== grade Thu Dec 31 21:21:14 UTC 2026 ==
+== grade Fri Jan  1 02:09:35 UTC 2027 ==
 nothing to grade
+  parlays 2026-12-31: slate not final yet (6/8 games) — left ungraded
 
 === Parlays ===
 core     4/19  P&L -5.90u
@@ -13,7 +14,7 @@ stack    3/9  P&L -3.01u
 TOTAL    14/87  P&L -33.07u
 
 === Record ===
-== board Thu Dec 31 21:21:14 UTC 2026 ==
+== board Fri Jan  1 02:09:35 UTC 2027 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  W. Johnston             DAL  NYR  F     3.5  19.6  0.384   +160        0.582       
 2  K. Connor               WPG  CGY  F    3.65  22.2  0.381   +162        0.615       
@@ -42,12 +43,7 @@ TOTAL    14/87  P&L -33.07u
 25 A. Lafrenière           NYR  DAL  F     2.5  18.7  0.286   +250        0.375       
 
 341 players, 8 games -> docs/index.html
-== parlays Thu Dec 31 21:21:42 UTC 2026 ==
+== parlays Fri Jan  1 02:10:04 UTC 2027 ==
 
-[core2] 1.0u fair +398 (20.080%)  (no book prices)
-   K. Connor       WPG sog3 62%         3.65 SOG/g · L5 3.6 · 22.2 min · vs CGY A (30.1)
-   W. Johnston     DAL sog3 58%         3.5 SOG/g · L5 4.4 · 19.6 min · vs NYR A (29.1)
-   N. MacKinnon    COL sog3 56%         3.55 SOG/g · L5 3.8 · 20.5 min · vs UTA C (26.2)
-
-logged 1 tickets to parlays.csv
+logged 0 tickets to parlays.csv
 page re-rendered with parlays
