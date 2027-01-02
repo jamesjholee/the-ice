@@ -1,6 +1,5 @@
-== grade Fri Jan  1 21:40:57 UTC 2027 ==
+== grade Sat Jan  2 02:12:58 UTC 2027 ==
 nothing to grade
-graded 1 parlay tickets
 
 === Parlays ===
 core     4/19  P&L -5.90u
@@ -14,7 +13,7 @@ stack    3/9  P&L -3.01u
 TOTAL    14/88  P&L -34.07u
 
 === Record ===
-== board Fri Jan  1 21:40:58 UTC 2027 ==
+== board Sat Jan  2 02:12:59 UTC 2027 ==
 #  player                  tm   opp  G   SOG/g   toi   P(G)   fair   book   P3+  book3
 1  C. Gauthier             ANA  NJD  F     4.0  19.8  0.364   +175         0.62       
 2  M. Boldy                MIN  PIT  F    3.05  21.1  0.336   +198        0.493       
@@ -43,7 +42,7 @@ TOTAL    14/88  P&L -34.07u
 25 C. Brown                NJD  ANA  F    2.25  18.1  0.256   +291        0.326       
 
 216 players, 5 games -> docs/index.html
-== parlays Fri Jan  1 21:41:15 UTC 2027 ==
+== parlays Sat Jan  2 02:13:16 UTC 2027 ==
 
 logged 0 tickets to parlays.csv
 page re-rendered with parlays
